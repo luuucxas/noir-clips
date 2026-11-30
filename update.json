@@ -1,12 +1,12 @@
 {
-  "version": "0.49",
-  "notes": "Nur noch die .exe nötig – blur, FFmpeg und YouTube-Werkzeuge werden beim ersten Start geladen",
+  "version": "0.50",
+  "notes": "Neu: Video Edit – Clips mit Übergängen, mehreren Songs, Filtern, Unschärfe-Masken und Hochskalieren (optional mit NVIDIA TensorRT) zu einem Video zusammenschneiden. Filter jetzt auch im normalen Export.",
   "files": [
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "ab899e78ae8eccd49dc91bed79418d8572fc0d59cc1253b656636aa4222f63c3",
-      "size": 13509632
+      "sha256": "8c5f356a98cd63ce38472fe598641119414ed90b09e31ed03e80d9caf036168d",
+      "size": 13884416
     }
   ],
   "components": [
