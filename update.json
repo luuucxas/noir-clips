@@ -1,12 +1,12 @@
 {
-  "version": "0.50",
-  "notes": "Neu: Video Edit – Clips mit Übergängen, mehreren Songs, Filtern, Unschärfe-Masken und Hochskalieren (optional mit NVIDIA TensorRT) zu einem Video zusammenschneiden. Filter jetzt auch im normalen Export.",
+  "version": "0.51",
+  "notes": "„Was ist neu?“ erscheint jetzt zuverlässig direkt nach jedem Update.",
   "files": [
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "8c5f356a98cd63ce38472fe598641119414ed90b09e31ed03e80d9caf036168d",
-      "size": 13884416
+      "sha256": "5808b96bfcccadc92ad65d1d3b7c534ff33bce34b8048942be3e0d923004e15d",
+      "size": 13884928
     }
   ],
   "components": [
