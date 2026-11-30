@@ -1,12 +1,12 @@
 {
-  "version": "0.51",
-  "notes": "„Was ist neu?“ erscheint jetzt zuverlässig direkt nach jedem Update.",
+  "version": "0.54",
+  "notes": "Hochskalieren mit TensorRT: neues Modell für echte Aufnahmen – keine lila Farbsäume mehr, mehr Details. Dazu: Farbkorrektur beim Hochskalieren, Presets für Video Edit, Filter-Werte per Doppelklick eintippen.",
   "files": [
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "5808b96bfcccadc92ad65d1d3b7c534ff33bce34b8048942be3e0d923004e15d",
-      "size": 13884928
+      "sha256": "77709233a2dee392a767b724be9ca12a3fb761ad21e44852a8bd7e852b249941",
+      "size": 13896704
     }
   ],
   "components": [
