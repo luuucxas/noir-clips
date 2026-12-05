@@ -1,11 +1,11 @@
 {
-  "version": "0.55",
-  "notes": "Video Edit: Clip-Ton bleibt synchron zum Bild, Song-Anfang frei verschiebbar (auch bei kurzen Songs). Dazu: neues Modell für TensorRT, Presets, Filter-Werte per Doppelklick.",
+  "version": "0.56",
+  "notes": "Clips prüfen zeigt jetzt die Anzahl gefundener Kills an.",
   "files": [
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "15fefdf8372ac5fade41737149fda8eece362dbe4b904d71d7a0862e4429124d",
+      "sha256": "5d827df11041a702e12f439d18ed158d103706d98423a4ab232f8d4a21ec79aa",
       "size": 13899264
     }
   ],
