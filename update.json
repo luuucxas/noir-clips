@@ -1,12 +1,12 @@
 {
-  "version": "0.56",
-  "notes": "Clips prüfen zeigt jetzt die Anzahl gefundener Kills an.",
+  "version": "0.57",
+  "notes": "Neu: Settings mit Soundpack-Editor – Waffen-Sounds ersetzen, Soundpacks mischen, Klang anpassen und fertig verschlüsselt exportieren (ohne ArchiveFix).",
   "files": [
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "5d827df11041a702e12f439d18ed158d103706d98423a4ab232f8d4a21ec79aa",
-      "size": 13899264
+      "sha256": "88cda7ab47ee7ab3d2f0100455e12b470e45d475a388f73fe11433a311805190",
+      "size": 18007552
     }
   ],
   "components": [
