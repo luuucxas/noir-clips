@@ -1,12 +1,12 @@
 {
-  "version": "0.57",
-  "notes": "Neu: Settings mit Soundpack-Editor – Waffen-Sounds ersetzen, Soundpacks mischen, Klang anpassen und fertig verschlüsselt exportieren (ohne ArchiveFix).",
+  "version": "0.58",
+  "notes": "Neu: NVE Editor in den Settings – NVE-Pakete öffnen, Himmel, Wolken, Licht und Nebel mit Vorschau (echte GTA-Wolken) bearbeiten und als RPF exportieren. Soundpack: Knopf „Headshot Sound entfernen“.",
   "files": [
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "88cda7ab47ee7ab3d2f0100455e12b470e45d475a388f73fe11433a311805190",
-      "size": 18007552
+      "sha256": "f1b637eea0b67ed8378af2b374c97e20cfec1a4cccca571fb865e6083a722cea",
+      "size": 18783232
     }
   ],
   "components": [
