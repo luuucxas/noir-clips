@@ -1,3 +1,9 @@
+# NOIR Clips 0.60.1
+
+18.12.2026 · Scroll-Fix im NVE-Editor
+
+- Die Wetterliste und der Timecycle-Editor bleiben beim Scrollen in getrennten Bereichen. Bei schmaleren Fenstern wechselt die Ansicht auf ein zweizeiliges Layout.
+
 # NOIR Clips 0.60
 
 18.12.2026 · Waffenskins, FPS-Preset und neues Layout

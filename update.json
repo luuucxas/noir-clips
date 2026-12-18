@@ -1,6 +1,6 @@
 {
-  "version": "0.60",
-  "notes": "Neu in 0.60: 3D-Waffenskin-Editor mit Bildebenen und BC7-Export, Forced Weather, FPS Boost, Mono-Sounds, Wind-Preset und neues Layout.",
+  "version": "0.60.1",
+  "notes": "Scroll-Fix im NVE-Editor: Wetterliste und Timecycle-Editor überlagern sich beim Wechsel auf schmalere Fenster nicht mehr.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "46c2928ad22e926b3b5e8bb3338ea2d66a8d879d37b2822a3ec425951ba1ed91",
-      "size": 95635968
+      "sha256": "6bbe2ca18b1a0d6feec68ee05168b12031712a134c9489d8981d5b618592112c",
+      "size": 95636480
     }
   ],
   "components": [
