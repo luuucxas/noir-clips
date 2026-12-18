@@ -1,0 +1,11 @@
+# NOIR Clips 0.60
+
+18.12.2026 · Waffenskins, FPS-Preset und neues Layout
+
+- **Waffenskin-Editor** — Pistolen unabhängig gestalten. PNG und JPG aus einer Datei oder einem direkten Bildlink laden, Ebenen am drehbaren 3D-Modell verschieben und Farbton, Sättigung und Helligkeit anpassen.
+- **Waffenskin-Export** — Die eingebettete Diffuse-Textur black.dds wird als 1024 × 1024 BC7 gespeichert. Karten für Normalen und Glanz sowie Magazine und Schalldämpfer behalten ihre Originaldaten. Der Ebenenstand bleibt zur Weiterbearbeitung lokal gespeichert.
+- **Forced Weather** — Wähle einen Timecycle für die weather.xml. Sein ursprünglicher CloudSettingsName bleibt erhalten. clouds.xml und cloudkeyframes.xml werden dadurch nicht verändert.
+- **FPS Boost** — Weniger Fernschatten, Reflexionen und Partikellicht sowie ausgeschaltete Straßen- und Autolichter. Die allgemeine Sichtweite bleibt erhalten. Der separate Zusatz FPS Boost-Dateien ergänzt fehlende LOD-Modelle und Texturen bei älteren NVEs.
+- **Licht-Presets** — Autolichter lassen sich ausschalten und aus der GTA-Installation wiederherstellen. Charakter leuchten startet bei Stärke 2, die Stärke ist im aktiven Preset einstellbar.
+- **Soundpacks** — Der Modus wird beim Neustart zurückgesetzt. Importierte und übernommene Sounds werden in Mono gespeichert. Wind entfernen schaltet vier Spuren in weather.awc stumm und lässt sich rückgängig machen.
+- **Oberfläche** — Eine kompakte Kopfzeile mit neuem Logo und Fensterknöpfen. Überarbeitete Start- und Arbeitsansichten für NVE, Soundpacks und Video Edit. Weiter zum Export sitzt direkt unter der Clip-Liste.

@@ -1,6 +1,6 @@
 {
-  "version": "0.59",
-  "notes": "Fünf NVE-Zusätze mit automatischer Erkennung, verschiebbare Zeitbalken und PED Light für alle Uhrzeiten. NVEs lassen sich ohne Sicherungskopie überschreiben. Im Soundpack-Editor kannst du einen Schuss für alle sechs Schalldämpfer-Sounds übernehmen und das Entfernen des Headshot-Sounds rückgängig machen. Exportiere Änderungen vor dem Schließen.",
+  "version": "0.60",
+  "notes": "Neu in 0.60: 3D-Waffenskin-Editor mit Bildebenen und BC7-Export, Forced Weather, FPS Boost, Mono-Sounds, Wind-Preset und neues Layout.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -21,10 +21,16 @@
       "size": 79700992
     },
     {
+      "path": "nve/gunskins.rpf",
+      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/gunskins.rpf",
+      "sha256": "d3f6cf37f0f39d89a2071da3f6e1f2ae7615964af4ef0fc2ee7af84b487f5bef",
+      "size": 90099712
+    },
+    {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "30296326c510c1d6c4dab0c74c4b0deadbc04c58ce13523f5268ae2d9c41d1f0",
-      "size": 82142208
+      "sha256": "46c2928ad22e926b3b5e8bb3338ea2d66a8d879d37b2822a3ec425951ba1ed91",
+      "size": 95635968
     }
   ],
   "components": [
