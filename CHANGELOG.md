@@ -1,3 +1,10 @@
+# NOIR Clips 0.60.2
+
+19.12.2026 · FPS-Boost-Fix
+
+- FPS-Boost-Modelle und Texturen werden mit ihren ursprünglichen GTA-Ressourcenflags exportiert. Dadurch wird der fehlerhafte Export von farlods.ydd behoben.
+- Bereits betroffene NVEs können direkt im NVE-Editor erneut exportiert und automatisch repariert werden. Die Ressourcendaten bleiben unverändert.
+
 # NOIR Clips 0.60.1
 
 18.12.2026 · Scroll-Fix im NVE-Editor

@@ -1,6 +1,6 @@
 {
-  "version": "0.60.1",
-  "notes": "Scroll-Fix im NVE-Editor: Wetterliste und Timecycle-Editor überlagern sich beim Wechsel auf schmalere Fenster nicht mehr.",
+  "version": "0.60.2",
+  "notes": "FPS-Boost-Fix: GTA-Ressourcen werden korrekt exportiert. Bereits betroffene NVEs werden beim erneuten Export automatisch repariert.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "6bbe2ca18b1a0d6feec68ee05168b12031712a134c9489d8981d5b618592112c",
-      "size": 95636480
+      "sha256": "f8a418b51afb9a5c60c928da28531072df517dc729984bf528f61e31da799a55",
+      "size": 95634432
     }
   ],
   "components": [
