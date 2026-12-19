@@ -1,3 +1,10 @@
+# NOIR Clips 0.60.6
+
+19.12.2026 · Neue Kill-Erkennung und verbesserter Clip-Zuschnitt
+
+- **Kill-Erkennung** — Die seitliche „Du hast … getötet“-Benachrichtigung wird erkannt. Das rote Crosshair hilft bei der genauen Bestimmung des Kill-Zeitpunkts. Data Matrix und QR-Codes werden weiterhin erkannt, und doppelte Treffer werden zusammengeführt. Die zusätzliche HUD-Suche ist in den Clip-Einstellungen ein- und ausschaltbar.
+- **Clip-Zuschnitt** — Größere Ziehgriffe bleiben auch am Anfang und Ende einer vollständig ausgewählten Aufnahme erreichbar. Die Schnittgrenzen lassen sich präzise und ohne Sprung beim Greifen verschieben.
+
 # NOIR Clips 0.60.5
 
 19.12.2026 · Forced Weather, Soundpack-Fixes und Waffenskin-Oberfläche

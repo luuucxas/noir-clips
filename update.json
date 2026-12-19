@@ -1,6 +1,6 @@
 {
-  "version": "0.60.5",
-  "notes": "Forced-Weather-Fix für ältere weather.xml-Dateien, vollständige Übernahme der Pistolen-Schussvarianten, Unterstützung kopierter Soundpack-RPFs und korrigierter Waffenskin-Schalter.",
+  "version": "0.60.6",
+  "notes": "Neue Kill-Erkennung für seitliche Kill-Notifications und rotes Crosshair sowie größere, präzisere Ziehgriffe beim Clip-Zuschnitt.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "5a8674270f7493ce91751e3b58f6521717312c70321d131f526196d054ba5f1c",
-      "size": 95670784
+      "sha256": "86448f5a2c1a5ffc12cc651fa9e90e202f7eaf701d1177427fb8f4ab8a81279f",
+      "size": 95717376
     }
   ],
   "components": [
