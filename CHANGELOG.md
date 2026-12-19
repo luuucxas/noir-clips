@@ -1,3 +1,12 @@
+# NOIR Clips 0.60.5
+
+19.12.2026 · Forced Weather, Soundpack-Fixes und Waffenskin-Oberfläche
+
+- **Forced Weather** — Fehlerhafte und doppelte XML-Deklarationen mit Version 0.0 und Encoding UTF-0 werden beim Export bereinigt. Der originale Cloud-Eintrag des ausgewählten Wetters bleibt erhalten.
+- **Soundpacks mischen** — Für Pistole, Combat Pistol und Pistole .50 werden nun beide zugehörigen Schussvarianten in WEAPONS_PLAYER.rpf und RESIDENT.rpf gemeinsam übernommen. Mono-Sounds behalten die Abtastrate und Klangdaten ihrer Quelle.
+- **RPF-Dateinamen** — Soundpacks mit Zusätzen wie „- Kopie“, „- Copy“ und „(1)“ werden erkannt und entschlüsselt. Beim Export erhalten sie automatisch ihre originalen GTA-Dateinamen.
+- **Waffenskins** — Der Schalter für die individuelle Waffenskin-Auswahl wird korrekt angezeigt und mittig zur Modellauswahl ausgerichtet.
+
 # NOIR Clips 0.60.4
 
 19.12.2026 · FPS-Boost-Erkennung und Waffenskin-Auswahl

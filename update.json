@@ -1,6 +1,6 @@
 {
-  "version": "0.60.4",
-  "notes": "FPS-Boost-Dateien werden ordnerübergreifend erkannt und wiederverwendet. Waffenskins können pro Waffe aktiviert oder deaktiviert werden.",
+  "version": "0.60.5",
+  "notes": "Forced-Weather-Fix für ältere weather.xml-Dateien, vollständige Übernahme der Pistolen-Schussvarianten, Unterstützung kopierter Soundpack-RPFs und korrigierter Waffenskin-Schalter.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "93717365265b9b4643098e74b4d42357e5d59aaefc18bcb4b63eb36fe24fd612",
-      "size": 95660032
+      "sha256": "5a8674270f7493ce91751e3b58f6521717312c70321d131f526196d054ba5f1c",
+      "size": 95670784
     }
   ],
   "components": [
