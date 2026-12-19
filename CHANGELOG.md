@@ -1,3 +1,10 @@
+# NOIR Clips 0.60.7
+
+19.12.2026 · Vollständige Clips beim Export
+
+- Große Clips werden in der ausgewählten Länge exportiert. Die automatische Aufteilung in kürzere Dateien entfällt, damit Kill-Zeitpunkt und Schnittgrenzen erhalten bleiben.
+- Bei Bedarf wird der vollständige Clip auf die 200-MB-Dateigrößengrenze komprimiert. Auflösung und Bildrate bleiben bei dieser automatischen Komprimierung erhalten.
+
 # NOIR Clips 0.60.6
 
 19.12.2026 · Neue Kill-Erkennung und verbesserter Clip-Zuschnitt

@@ -1,6 +1,6 @@
 {
-  "version": "0.60.6",
-  "notes": "Neue Kill-Erkennung für seitliche Kill-Notifications und rotes Crosshair sowie größere, präzisere Ziehgriffe beim Clip-Zuschnitt.",
+  "version": "0.60.7",
+  "notes": "Export-Fix: Auch große Clips bleiben vollständig erhalten. Bei Bedarf werden sie auf die Dateigrößengrenze komprimiert.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "86448f5a2c1a5ffc12cc651fa9e90e202f7eaf701d1177427fb8f4ab8a81279f",
-      "size": 95717376
+      "sha256": "524dce025ab8bccf1bd92008d82245b9a4d7c50a4ae765b60347f2400210613f",
+      "size": 95714304
     }
   ],
   "components": [
