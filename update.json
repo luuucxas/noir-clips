@@ -1,6 +1,6 @@
 {
-  "version": "0.60.3",
-  "notes": "FiveM-Kompatibilitätsfix: Die absturzverursachende leere farlods.ydd wird beim NVE-Export automatisch entfernt. Die vier übrigen FPS-Boost-Dateien bleiben enthalten.",
+  "version": "0.60.4",
+  "notes": "FPS-Boost-Dateien werden ordnerübergreifend erkannt und wiederverwendet. Waffenskins können pro Waffe aktiviert oder deaktiviert werden.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "9b1909c70d687c34d76222ac38dbf783d66019151e05a2d5da15618f21208055",
-      "size": 95661568
+      "sha256": "93717365265b9b4643098e74b4d42357e5d59aaefc18bcb4b63eb36fe24fd612",
+      "size": 95660032
     }
   ],
   "components": [

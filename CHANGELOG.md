@@ -1,3 +1,10 @@
+# NOIR Clips 0.60.4
+
+19.12.2026 · FPS-Boost-Erkennung und Waffenskin-Auswahl
+
+- FPS-Boost-Dateien werden auch in anderen Ordnern des NVEs erkannt und wiederverwendet. Fehlende Assembly-Einträge werden mit dem vorhandenen Dateipfad ergänzt. Die problematische farlods.ydd wird weiterhin aus betroffenen NVEs entfernt und nicht neu hinzugefügt.
+- Für Pistole, Pistole .50 und Pistole Mk II kann im Waffenskin-Editor einzeln gewählt werden, ob ein Skin installiert wird. Abgewählte Waffen behalten ihre ursprünglichen Modelle, Magazine und Texturen im Spiel. Sind alle Waffen abgewählt, wird das Waffenskin-Paket entfernt.
+
 # NOIR Clips 0.60.3
 
 19.12.2026 · FiveM-Kompatibilitätsfix
