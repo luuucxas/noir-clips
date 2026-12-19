@@ -1,3 +1,10 @@
+# NOIR Clips 0.60.3
+
+19.12.2026 · FiveM-Kompatibilitätsfix
+
+- Die leere farlods.ydd wurde als Ursache für den FiveM-Absturz bestätigt und aus dem FPS-Boost-Zusatz entfernt.
+- Betroffene NVEs werden beim erneuten Export automatisch repariert. Der zugehörige Assembly-Eintrag wird entfernt; die anderen vier FPS-Boost-Dateien bleiben erhalten.
+
 # NOIR Clips 0.60.2
 
 19.12.2026 · FPS-Boost-Fix

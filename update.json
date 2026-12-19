@@ -1,6 +1,6 @@
 {
-  "version": "0.60.2",
-  "notes": "FPS-Boost-Fix: GTA-Ressourcen werden korrekt exportiert. Bereits betroffene NVEs werden beim erneuten Export automatisch repariert.",
+  "version": "0.60.3",
+  "notes": "FiveM-Kompatibilitätsfix: Die absturzverursachende leere farlods.ydd wird beim NVE-Export automatisch entfernt. Die vier übrigen FPS-Boost-Dateien bleiben enthalten.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "f8a418b51afb9a5c60c928da28531072df517dc729984bf528f61e31da799a55",
-      "size": 95634432
+      "sha256": "9b1909c70d687c34d76222ac38dbf783d66019151e05a2d5da15618f21208055",
+      "size": 95661568
     }
   ],
   "components": [
