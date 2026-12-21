@@ -1,6 +1,6 @@
 {
-  "version": "0.60.7",
-  "notes": "Export-Fix: Auch große Clips bleiben vollständig erhalten. Bei Bedarf werden sie auf die Dateigrößengrenze komprimiert.",
+  "version": "0.60.18",
+  "notes": "Face Paint mit editierbaren Farben-Ebenen, 2048 × 2048 BC7, Pattern-Wiederholung, Strg+Z/Strg+Y, schnellerer Kill-Scan und vereinfachte Soundpack-Oberfläche.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "524dce025ab8bccf1bd92008d82245b9a4d7c50a4ae765b60347f2400210613f",
-      "size": 95714304
+      "sha256": "3bca6030b449715f8c7b8468ed5cd2b696a6bee641063b67c1bde1082f71d7c1",
+      "size": 95777792
     }
   ],
   "components": [

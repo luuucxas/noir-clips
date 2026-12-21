@@ -1,3 +1,17 @@
+# NOIR Clips 0.60.18
+
+21.12.2026 · Face Paint, 2K-Waffenskins und schnellerer Scan
+
+- **Face Paint** — Einzelne Flächen direkt am 3D-Waffenmodell bemalen und radieren. Ein halbtransparentes Drahtgitter erleichtert die Auswahl. Mit WASD frei bewegen, mit der Maus drehen und zoomen sowie die Kamera zurücksetzen.
+- **Farben-Ebenen** — Jede Farbe erhält eine eigene Ebene mit einstellbarer Deckkraft, Sichtbarkeit und Reihenfolge. Der HEX-Farbcode einer bestehenden Ebene lässt sich direkt bearbeiten. Alle zugehörigen bemalten Flächen werden umgefärbt. Ältere Bemalungen können nach Farben aufgeteilt werden.
+- **2K-Texturen** — Diffuse-Texturen werden in 2048 × 2048 BC7 exportiert. Bild- und Face-Paint-Ebenen werden in 2K gerendert.
+- **Pattern** — Bilder über die gesamte UV-Textur wiederholen und die Mustergröße unabhängig einstellen.
+- **Bearbeitung** — Strg+Z und Strg+Y für Bilder, Pattern, Farben, Farbkorrekturen und Face Paint. Der Waffenskin-Editor schließt sich beim Klick außerhalb des Fensters. Der Pattern-Schalter wird korrekt dargestellt.
+- **Soundpacks** — Der manuelle Zuordnen-Modus wurde entfernt und die Oberfläche vereinfacht.
+- **Kill-Erkennung** — Kill-Notify, Crosshair, Data Matrix und QR werden parallel ausgewertet. Die CPU-Dekodierung vermeidet bei der erweiterten Erkennung unnötige Übertragungen von der Grafikkarte.
+- **NVE-Updates** — Low Texture und Waffenskin-Vorlagen werden bei künftigen Updates im lokalen App-Datenordner abgelegt. Vorhandene Installationen können ihre bisherigen Dateien weiter nutzen.
+
+
 # NOIR Clips 0.60.7
 
 19.12.2026 · Vollständige Clips beim Export
