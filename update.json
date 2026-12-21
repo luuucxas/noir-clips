@@ -1,6 +1,6 @@
 {
-  "version": "0.60.18",
-  "notes": "Face Paint mit editierbaren Farben-Ebenen, 2048 × 2048 BC7, Pattern-Wiederholung, Strg+Z/Strg+Y, schnellerer Kill-Scan und vereinfachte Soundpack-Oberfläche.",
+  "version": "0.60.20",
+  "notes": "Deutlich schnellerer Kill-Scan: Keyframe-Suche mit anschließender präziser Prüfung, optimierte Kill-Notify-Erkennung und Direct3D11-Dekodierung.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "3bca6030b449715f8c7b8468ed5cd2b696a6bee641063b67c1bde1082f71d7c1",
-      "size": 95777792
+      "sha256": "31c27acfa02675745e1d068638c0d6c3c99655980d781f1e31a21ec2c3a81c91",
+      "size": 95793664
     }
   ],
   "components": [

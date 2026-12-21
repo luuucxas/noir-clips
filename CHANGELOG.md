@@ -1,3 +1,12 @@
+# NOIR Clips 0.60.20
+
+21.12.2026 · Deutlich schnellerer Kill-Scan
+
+- **Schnellsuche** — Bei kurzen Keyframe-Abständen werden Codes und Kill-Notify zunächst anhand der Keyframes gesucht. Verdächtige Stellen werden anschließend mit voller Suchrate einschließlich Crosshair genauer geprüft. Bei großen Keyframe-Abständen greift die vollständige Suche. Der gründliche Modus prüft weiterhin die gesamte Aufnahme.
+- **Dekodierung** — Direct3D11 überträgt für den vollständigen Scan nur die benötigten Bilder von der Grafikkarte. Die Kill-Notify-Erkennung wertet die Textmasken effizienter aus.
+- **Praxistest** — Eine 12:48 Minuten lange FiveM-Aufnahme mit 120 FPS wurde im schnellen Modus in rund acht Sekunden geprüft. Beide Scanverfahren fanden dieselben fünf Kill-Codes.
+
+
 # NOIR Clips 0.60.18
 
 21.12.2026 · Face Paint, 2K-Waffenskins und schnellerer Scan
