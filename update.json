@@ -1,6 +1,6 @@
 {
-  "version": "0.60.20",
-  "notes": "Deutlich schnellerer Kill-Scan: Keyframe-Suche mit anschließender präziser Prüfung, optimierte Kill-Notify-Erkennung und Direct3D11-Dekodierung.",
+  "version": "0.60.22",
+  "notes": "Größenverstellbarer Face-Paint-Pinsel, Waffentexturen aus weitergegebenen NVEs bearbeiten und vorhandene Zusätze entfernen.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "31c27acfa02675745e1d068638c0d6c3c99655980d781f1e31a21ec2c3a81c91",
-      "size": 95793664
+      "sha256": "ae6717e53272e1b6fc5b4e27e44053bcfb3a0614bd3b0e3b89dd10baa4cfa37d",
+      "size": 95820288
     }
   ],
   "components": [

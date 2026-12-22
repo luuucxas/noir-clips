@@ -1,3 +1,12 @@
+# NOIR Clips 0.60.22
+
+21.12.2026 · Face-Paint-Pinsel und geteilte NVEs bearbeiten
+
+- **Face Paint** — Pinselgröße von 1 bis 180 Pixeln einstellen. Der Pinselkreis zeigt den ausgewählten Bereich am 3D-Modell an. Mehrere sichtbare Flächen lassen sich durch Ziehen zusammen bemalen oder radieren. Ein Pinselstrich lässt sich mit Strg+Z rückgängig machen und mit Strg+Y wiederholen.
+- **Geteilte Waffenskins** — Weitergegebene NVEs mit unterstützten Waffenskins können wieder im Editor bearbeitet werden. Die eingebettete Diffuse-Textur wird bei fehlenden lokalen Projektdaten als zusammengefasste Bildebene geladen. Bereits deaktivierte Waffen werden erkannt.
+- **Zusätze** — Vorhandene Zusätze können abgewählt und beim Export entfernt werden. Andere Assembly-Einträge und weiterhin referenzierte Dateien bleiben erhalten.
+
+
 # NOIR Clips 0.60.20
 
 21.12.2026 · Deutlich schnellerer Kill-Scan
