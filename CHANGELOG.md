@@ -1,3 +1,11 @@
+# NOIR Clips 0.60.23
+
+22.12.2026 · Freie Waffenskin-Kamera
+
+- **Kamerasteuerung** — Mit Shift nach oben und Strg nach unten fliegen. Beide Tasten lassen sich mit WASD kombinieren. Der Kamerawinkel bleibt beim Verschieben erhalten.
+- **Tastenkürzel** — Strg+Z und Strg+Y für die Waffenskin-Bearbeitung funktionieren weiterhin.
+
+
 # NOIR Clips 0.60.22
 
 21.12.2026 · Face-Paint-Pinsel und geteilte NVEs bearbeiten

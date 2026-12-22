@@ -1,6 +1,6 @@
 {
-  "version": "0.60.22",
-  "notes": "Größenverstellbarer Face-Paint-Pinsel, Waffentexturen aus weitergegebenen NVEs bearbeiten und vorhandene Zusätze entfernen.",
+  "version": "0.60.23",
+  "notes": "Freie Kamera im Waffenskin-Editor: Mit Shift hoch und Strg runter fliegen. WASD und Strg+Z bleiben verfügbar.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "ae6717e53272e1b6fc5b4e27e44053bcfb3a0614bd3b0e3b89dd10baa4cfa37d",
-      "size": 95820288
+      "sha256": "8fb415850fa3ecbc60612ac1a1d9417219f5962516ad77a1ab289bc17622fe21",
+      "size": 95821312
     }
   ],
   "components": [
