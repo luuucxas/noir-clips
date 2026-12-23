@@ -1,6 +1,6 @@
 {
-  "version": "0.60.24",
-  "notes": "Neue Motive liegen über vorhandenen Farb- und Bildebenen, dezente Auswahlkontur und automatische Reparatur fehlender NVE-Zusatzdateien.",
+  "version": "0.60.25",
+  "notes": "Video Edit: Fix für den Fehler „Bilder auslesen: keine Bilder“ beim Hochskalieren mit Real-ESRGAN.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "703985bb4efd020047e768062af1dfcca348a2e9dd45442695155d6a05234384",
-      "size": 95830016
+      "sha256": "fc3e640411c4aa1692f80428cdef096bb48b1da94e5b81bcf2f341218854e79e",
+      "size": 95838720
     }
   ],
   "components": [

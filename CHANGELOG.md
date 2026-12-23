@@ -1,3 +1,11 @@
+# NOIR Clips 0.60.25
+
+23.12.2026 · Hochskalieren beim Video-Export
+
+- **Video Edit** — Beim Hochskalieren mit Real-ESRGAN werden die tatsächlichen Videobilder durchgehend eingelesen. Abweichende Tonspurlängen verursachen keinen Fehler „Bilder auslesen: keine Bilder“ mehr. Auch der letzte kurze Videoabschnitt wird vollständig verarbeitet.
+- **Export-Test** — 2160p mit 120 FPS erfolgreich getestet. Alle 91 Bilder des Testvideos wurden exportiert.
+
+
 # NOIR Clips 0.60.24
 
 23.12.2026 · Motiv-Ebenen und NVE-Dateien
