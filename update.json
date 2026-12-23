@@ -1,6 +1,6 @@
 {
-  "version": "0.60.23",
-  "notes": "Freie Kamera im Waffenskin-Editor: Mit Shift hoch und Strg runter fliegen. WASD und Strg+Z bleiben verfügbar.",
+  "version": "0.60.24",
+  "notes": "Neue Motive liegen über vorhandenen Farb- und Bildebenen, dezente Auswahlkontur und automatische Reparatur fehlender NVE-Zusatzdateien.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "8fb415850fa3ecbc60612ac1a1d9417219f5962516ad77a1ab289bc17622fe21",
-      "size": 95821312
+      "sha256": "703985bb4efd020047e768062af1dfcca348a2e9dd45442695155d6a05234384",
+      "size": 95830016
     }
   ],
   "components": [

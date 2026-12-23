@@ -1,3 +1,11 @@
+# NOIR Clips 0.60.24
+
+23.12.2026 · Motiv-Ebenen und NVE-Dateien
+
+- **Waffenskins** — Neu eingefügte Motive liegen über vorhandenen Bild- und Farben-Ebenen. Die Reihenfolge lässt sich weiterhin anpassen. Beim Verschieben zeigt die 3D-Vorschau eine dezente Auswahlkontur.
+- **NVE-Export** — Fehlende oder beschädigte NVE-Zusatzdateien werden bei Bedarf automatisch heruntergeladen, anhand ihrer SHA-256-Prüfsumme verifiziert und lokal gespeichert.
+
+
 # NOIR Clips 0.60.23
 
 22.12.2026 · Freie Waffenskin-Kamera
