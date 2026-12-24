@@ -1,3 +1,14 @@
+# NOIR Clips 0.61.1
+
+24.12.2026 · Waffenskins mit KI
+
+- **Skins mit KI** — Im Waffenskin-Editor auf „Mit KI erstellen …“: Vorlage und Anweisung kopieren, bei ChatGPT, Gemini oder einer anderen Bild-KI einfügen und das fertige Bild mit Strg+V zurückholen. Der Client richtet das Bild aus und legt es passend auf die Waffe. Je nach KI können Ergebnisse abweichen, manche lehnen Bilder von Waffen ab.
+- **Einfügen mit Strg+V** — Bilder lassen sich überall im Waffenskin-Editor direkt aus der Zwischenablage einfügen. Freigestellte Bilder wie Logos kommen als Motiv dazu, alles andere als Skin für die ganze Waffe.
+- **Kamera** — Die Waffe folgt beim Ziehen nach oben und unten jetzt der Maus.
+- **Downloads** — Eigene kleine Meldung mit „Öffnen“ und „Im Ordner zeigen“ statt des Fensters von Edge.
+- **Embroidery** — Schärfere Vorschau auf großen Bildschirmen. Das fertige Bild lässt sich direkt in die Zwischenablage kopieren.
+
+
 # NOIR Clips 0.61.0
 
 24.12.2026 · Discord-Login, Freepaint und neue Bereiche
