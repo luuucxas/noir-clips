@@ -1,6 +1,6 @@
 {
-  "version": "0.61.1",
-  "notes": "Neu: Waffenskins mit ChatGPT, Gemini oder einer anderen Bild-KI erstellen, Bilder mit Strg+V einfügen, neue Download-Meldung und korrigierte Kamera im Waffenskin-Editor.",
+  "version": "0.61.2",
+  "notes": "Neu: Vergibt das Team dir direkt Zugang, reicht die Anmeldung mit Discord ohne Key. Änderungen an deinem Zugang erscheinen von selbst. Für das Team: Keys für einzelne Bereiche, Keys bearbeiten und Mitgliederliste.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "5869d19b2e4937121be6ab7bcc044a7a33c8df123e5190cedb3aad33020ebb97",
-      "size": 97818112
+      "sha256": "2f5543a552578aaab5b571371c38b42401f3015724fcc22baaaa207684ea071d",
+      "size": 97840128
     }
   ],
   "components": [

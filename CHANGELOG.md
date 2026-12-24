@@ -1,3 +1,12 @@
+# NOIR Clips 0.61.2
+
+24.12.2026 · Zugang und Keys
+
+- **Zugang ohne Eintippen** — Vergibt das Team direkt Zugang an ein Discord-Konto, reicht die Anmeldung mit Discord. Ein Key muss dann nicht mehr eingegeben werden.
+- **Bereiche ändern sich live** — Der Zugang lässt sich nachträglich anpassen. Neue Bereiche erscheinen nach spätestens zwei Minuten von selbst, der Key bleibt gleich.
+- **Team** — Keys für einzelne Team-Bereiche, Keys bearbeiten und eine Mitgliederliste mit Details in der Key-Verwaltung.
+
+
 # NOIR Clips 0.61.1
 
 24.12.2026 · Waffenskins mit KI
