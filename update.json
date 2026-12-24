@@ -1,6 +1,6 @@
 {
-  "version": "0.60.25",
-  "notes": "Video Edit: Fix für den Fehler „Bilder auslesen: keine Bilder“ beim Hochskalieren mit Real-ESRGAN.",
+  "version": "0.61.0",
+  "notes": "Neu: Discord-Login mit Key, Embroidery, Tattoo und Karte im Client, Freepaint für Waffenskins und Motive drehen mit Q/R. Wichtig: Nach dem Update brauchst du einen Key. Den bekommst du auf unserem Discord.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "fc3e640411c4aa1692f80428cdef096bb48b1da94e5b81bcf2f341218854e79e",
-      "size": 95838720
+      "sha256": "35d3de87984077284a3c46468a2da097ef782ce4f2f96cacf2000db5b85db772",
+      "size": 97755136
     }
   ],
   "components": [

@@ -1,3 +1,16 @@
+# NOIR Clips 0.61.0
+
+24.12.2026 · Discord-Login, Freepaint und neue Bereiche
+
+- **Anmeldung** — Der Client wird mit dem Discord-Konto und einem Key freigeschaltet. Ein eingelöster Key ist fest mit dem Konto verbunden. **Nach dem Update wird ein Key benötigt**, erhältlich auf unserem Discord: https://discord.gg/noirclothing
+- **Neue Bereiche** — Embroidery, Tattoo und die interaktive Karte sind direkt im Client. Der Key bestimmt, welche Bereiche freigeschaltet sind.
+- **Freepaint** — Waffenskins frei mit dem Pinsel bemalen. Der Strich läuft über mehrere Flächen und UV-Nähte weiter, verdeckte Stellen bleiben unberührt. Radieren mit Alt oder dem Radierer, Strg+Z und Strg+Y funktionieren pro Strich.
+- **Motive drehen** — Ausgewählte Motive und Muster mit Q nach links und mit R nach rechts drehen. Gedrückt halten dreht weiter. Der Winkel lässt sich auch am Regler einstellen.
+- **NVE-Export** — Nach dem Speichern in einem anderen Ordner arbeitet der Editor mit der neuen Datei weiter. Die vorherige Datei lässt sich auf Nachfrage in den Papierkorb legen.
+- **Oberfläche** — Aufgeräumte Seitenleiste, schlankere Scrollbalken und ein neues Design für Anmeldung und Startseiten.
+- **Team** — Übersicht, Tickets, Transkripte, Showcase, Rechnungen, Verwaltung, Keys und Facepaint für Kleidungsmodelle im Client.
+
+
 # NOIR Clips 0.60.25
 
 23.12.2026 · Hochskalieren beim Video-Export
