@@ -1,3 +1,10 @@
+# NOIR Clips 0.61.3
+
+25.12.2026 · Forced Weather für jedes Wetter
+
+- **Forced Weather** — Jedes Wetter mit Timecycle lässt sich erzwingen, auch wenn in der weather.xml nur noch ein einziges steht. Ein bereits festgelegtes Wetter kann so jederzeit wieder gewechselt werden.
+
+
 # NOIR Clips 0.61.2
 
 24.12.2026 · Zugang und Keys

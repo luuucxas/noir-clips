@@ -1,6 +1,6 @@
 {
-  "version": "0.61.2",
-  "notes": "Neu: Vergibt das Team dir direkt Zugang, reicht die Anmeldung mit Discord ohne Key. Änderungen an deinem Zugang erscheinen von selbst. Für das Team: Keys für einzelne Bereiche, Keys bearbeiten und Mitgliederliste.",
+  "version": "0.61.3",
+  "notes": "Neu im NVE Editor: Mit Forced Weather lässt sich jedes Wetter mit Timecycle erzwingen, auch wenn in der weather.xml nur noch ein einziges steht.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "2f5543a552578aaab5b571371c38b42401f3015724fcc22baaaa207684ea071d",
-      "size": 97840128
+      "sha256": "50c7edc531c84cccafca4651f7dac91620357d8162e6fd13a609fb8ef720c694",
+      "size": 97875456
     }
   ],
   "components": [
