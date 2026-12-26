@@ -1,6 +1,6 @@
 {
-  "version": "0.61.3",
-  "notes": "Neu im NVE Editor: Mit Forced Weather lässt sich jedes Wetter mit Timecycle erzwingen, auch wenn in der weather.xml nur noch ein einziges steht.",
+  "version": "0.61.4",
+  "notes": "Neu: Order Backups und Order senden, Auftragsboard, Umsatz, Status und Windows-Benachrichtigungen. Die NVE-Vorschau rechnet jetzt wie das Spiel und die Karte hat ein neues Design.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "50c7edc531c84cccafca4651f7dac91620357d8162e6fd13a609fb8ef720c694",
-      "size": 97875456
+      "sha256": "2520b7adbcc09ab94f873c91a75c43bda342c4386c648916c70445d7efde8ed2",
+      "size": 98535424
     }
   ],
   "components": [

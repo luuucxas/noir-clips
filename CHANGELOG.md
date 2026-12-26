@@ -1,3 +1,20 @@
+# NOIR Clips 0.61.4
+
+26.12.2026 · Orders im Client
+
+- **Team** — Neuer Bereich „Order Backups“: alle verschickten Bestellungen mit Kunde, Verkäufer und Rechnungsnummer durchsuchen und die Dateien einzeln oder zusammen als ZIP herunterladen.
+- **Benachrichtigungen** — Windows meldet neue Tickets, Antworten von Kunden, bezahlte Rechnungen und Ausfälle. Einstellen unten links beim Konto, auf Wunsch läuft der Client nach dem Schließen neben der Uhr weiter.
+- **Auftragsboard** — Alle Aufträge als Spalten nach Stand. Karten ziehen, Zuständigen und Frist festlegen.
+- **Umsatz** — Umsatz pro Monat, Verkäufer und Produkt mit Filtern und CSV-Export.
+- **Status** — Neuer Bereich für Bot, Webseite, Gameserver, Server-PC und Backups auf einen Blick. Die Lieferzeit lässt sich dort und auf der Übersicht direkt ändern.
+- **Tickets** — Auftragsstand per Klick setzen, Ticket als erledigt markieren und Infos zum Kunden ansehen. Referenzbilder werden ordentlich nebeneinander gezeigt.
+- **NVE Editor** — Die Vorschau bleibt nicht mehr schwarz und rechnet jetzt wie das Spiel: Himmel, Wolken, Nebel, Licht und Belichtung nach den echten GTA-Formeln.
+- **Karte** — Neues Design: dunkle Noir-Karte über die ganze Fläche, aktive Marker leuchten. Die farbige Karte gibt es oben rechts weiterhin.
+- **Embroidery** — Der Export bricht nicht mehr mit „Zu wenig Speicher“ ab, wenn die Webseite kurz nicht antwortet. Reicht der Speicher wirklich nicht, geht es mit weniger Kantenglättung weiter.
+- **Order senden** — In der Ticket-Ansicht: für jedes Teil der Rechnung einen Ordner hineinziehen. Der Client packt alles in eine RAR-Datei und schickt sie wie bei /order ins Ticket. Ohne WinRAR auf dem PC wird es eine ZIP-Datei.
+- **Archive ansehen** — Bei RAR- und ZIP-Dateien in den Order Backups zeigt „Inhalt“ alle Ordner und Dateien. Bilder lassen sich direkt ansehen, Dateien und Ordner einzeln speichern oder alles mit „Entpacken“ in den Downloads-Ordner legen.
+
+
 # NOIR Clips 0.61.3
 
 25.12.2026 · Forced Weather für jedes Wetter
