@@ -1,3 +1,25 @@
+# NOIR Clips 0.61.5
+
+27.12.2026 · Cinematic Studio, Waffenskins und Vorschaubilder
+
+- **Waffenskins** — Neuer Bereich in den Settings: eigene Skins für Pistole, Pistole .50 und Pistole Mk II erstellen und als RPF für den mods-Ordner exportieren. Unabhängig von den Waffenskins im NVE Editor.
+- **Vorschaubilder** — Neuer Bereich unter „Werkzeuge“: Aus YDD und YTD wird ein fertiges Bild in 4K mit Vorder-, Rück- und Seitenansicht. Mehrere Texturen lassen sich auf einmal speichern. Mit echten Falten, der Beleuchtung aus den Blender-Vorschauen und Schärfe-Regler, Texturen auch direkt als PSD, Zoom per Mausrad, eigenem Hintergrundbild, Entrauschen, KI für schärfere Texturen und Export bis 8K.
+- **Cinematic Studio** — Neuer Bereich unter „Werkzeuge“: Deine Kleidung auf der GTA-Figur als Video in 9:16 oder 16:9, geschnitten auf den Beat deines Songs (Datei oder YouTube-Link). Acht Szenen, darunter Parkhaus mit Neonlicht, Racing mit GTA-Autos, Unterführung und Dach am Abend. Die Figur steht oder läuft in verschiedenen Gangarten und die Kamera geht mit.
+- **Cinematic Studio** — Mann oder Frau, Gesicht, Frisur, Haarfarbe, Bart, Schuhe und Hautfarbe per Farbcode stellst du selbst ein und speicherst Figuren mit Namen. GTA V muss auf dem PC installiert sein.
+- **Produkte** — YDD-Modelle lassen sich bei einem Produkt hinterlegen und sind dann für das ganze Team da, auch in Facepaint. Aus einer Rechnung heraus öffnen, als Produktbild übernehmen oder in den passenden Showcase-Channel posten.
+- **NVE Editor** — „FPS Boost“ verändert das Wasser nicht mehr. Neues Preset „Wasser wiederherstellen“ für Packs, in denen die Wasser-Werte schon auf 0 stehen.
+- **NVE Editor** — Große Wolken lassen sich unter „Wolken“ jetzt färben und heller machen, sichtbar in der Vorschau und im Spiel. Unter „Mischen“ kannst du die Waffenskins aus einem anderen NVE übernehmen.
+- **Video Edit** — Blur hat jetzt eigene Einstellungen direkt beim Exportieren und hängt nicht mehr vom Blur im Clip-Export ab. Klappt es mit der Grafikkarte nicht, wird es ohne sie noch einmal versucht. Ein selbst gewählter Pfad zur blur-cli.exe geht nicht mehr verloren.
+- **Auftragsboard** — Gleiche Reihenfolge wie in Discord. Tickets innerhalb einer Spalte ziehen verschiebt sie auch dort.
+- **Tickets** — Notizen zu jedem Ticket, sie bleiben auf deinem PC. Tickets in der Liste mit gedrückter Maustaste verschieben ändert die Reihenfolge auch in Discord.
+- **Tickets und Transkripte** — Ein Klick auf einen Namen zeigt Infos zur Person. Abgelaufene Bilder in Transkripten werden wieder geladen, solange es sie bei Discord noch gibt.
+- **Showcase** — Lädt deutlich schneller: kleine Vorschaubilder, das Original erst beim Vergrößern.
+- **Karte** — Ein Klick auf eine Fraktion zeigt nur ihre Marker. Notizen der Verkäufer werden um 8, 12 und 18 Uhr geleert.
+- **Farbwähler** — Eigener Farbwähler im Stil des Clients, mit Farbcode, Pipette und zuletzt benutzten Farben.
+- **Seitenleiste** — Programm, Werkzeuge und Team lassen sich einklappen.
+- **Soundpack** — Neuer Knopf „Step Sounds entfernen“: Hat ein Soundpack veränderte Schritte, werden sie durch die Standard-Sounds ersetzt. Der Knopf erscheint nur, wenn die Schritte vom Standard abweichen, und lässt sich rückgängig machen.
+
+
 # NOIR Clips 0.61.4
 
 26.12.2026 · Orders im Client

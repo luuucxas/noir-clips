@@ -1,6 +1,6 @@
 {
-  "version": "0.61.4",
-  "notes": "Neu: Order Backups und Order senden, Auftragsboard, Umsatz, Status und Windows-Benachrichtigungen. Die NVE-Vorschau rechnet jetzt wie das Spiel und die Karte hat ein neues Design.",
+  "version": "0.61.5",
+  "notes": "Neu: Cinematic Studio (deine Kleidung als Video auf den Beat), Waffenskins und Vorschaubilder bis 8K. Dazu Notizen in Tickets und viele Verbesserungen im NVE Editor.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "2520b7adbcc09ab94f873c91a75c43bda342c4386c648916c70445d7efde8ed2",
-      "size": 98535424
+      "sha256": "5d66c36338880215b60c528c56387684c88631968df707365c117231a9169fb1",
+      "size": 102038016
     }
   ],
   "components": [
