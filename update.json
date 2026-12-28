@@ -1,6 +1,6 @@
 {
-  "version": "0.61.6",
-  "notes": "Neu: Geöffnete Texturen aktualisieren sich von selbst, wenn du sie in Photoshop speicherst. Dazu ein größerer Waffenskin-Creator mit Aufsätzen und eine NVE Vorschau ohne grauen Schleier.",
+  "version": "0.62.0",
+  "notes": "Neu: Anprobe – Outfits an der Figur als Link für Kunden, zum Drehen und Zoomen. Dazu eigene Schuhe, alle 46 Gesichter, Waffenskins per Code teilen und die Skin-Library.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "c12843b61126522f006c58325cb1d452a64def0a1de41739da8766e4ad655b41",
-      "size": 102441984
+      "sha256": "096207c2f2bef4e45381fd885a8286b9ec68102fbadeda60afc855cce2d9f994",
+      "size": 102618624
     }
   ],
   "components": [

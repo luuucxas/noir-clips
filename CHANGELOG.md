@@ -1,3 +1,13 @@
+# NOIR Clips 0.62.0
+
+28.12.2026 · Anprobe und Waffenskins teilen
+
+- **Anprobe** — Neues Werkzeug fürs Team: ganze Outfits aus hinterlegten Produkten an einer Figur zusammenstellen und dem Kunden als Link schicken. Er dreht und zoomt im Browser und gibt jedes Outfit frei oder schreibt, was anders sein soll. Seine Antwort kommt ins Ticket.
+- **Cinematic Studio** — Eigene Schuhe hinterlegen: YDD und Textur auswählen, Namen geben, fertig. Sie stehen dann bei jeder Figur und in der Anprobe zur Auswahl. Andere Schuhe machen aus deiner Figur keine neue mehr. Außerdem gehen jetzt bei jeder Figur alle 46 GTA-Gesichter, mit Nummer.
+- **Waffenskins** — Skins lassen sich jetzt teilen: Du bekommst einen kurzen Code, und wer ihn in der App einfügt, hat denselben Skin mit allen Ebenen.
+- **Skin-Library** — Neu unter Waffenskins: Skins von anderen ansehen, drehen und mit einem Klick übernehmen. Eigene Skins kommen hinein, sobald das Team sie geprüft hat.
+- **NVE Editor** — Wurde die geöffnete Datei verschoben oder gelöscht, sagt die App das jetzt klar. Beim Schließen warnt sie, dass nicht exportierte Änderungen verloren gehen.
+
 # NOIR Clips 0.61.6
 
 28.12.2026 · Live-Texturen, Waffenskins und NVE Vorschau
