@@ -1,3 +1,15 @@
+# NOIR Clips 0.61.6
+
+28.12.2026 · Live-Texturen, Waffenskins und NVE Vorschau
+
+- **NVE Vorschau** — Der Randeffekt (Vignette) wird jetzt wie im Spiel berechnet. Vorher lag bei manchen Packs ein grauer Schleier über dem Bild, der wie Nebel aussah.
+- **Cinematic Studio** — Die Stelle im Song lässt sich jetzt direkt in der Wellenform ziehen. Nahaufnahmen gibt es nur noch von Teilen, die du importiert hast.
+- **Waffenskins** — Der Creator ist jetzt ein großer Arbeitsplatz. Du wählst aus, welche Aufsätze mitgefärbt werden (Schalldämpfer, erweitertes Magazin, Kompensator, Holo, Taschenlampe), färbst ganze Teile mit einem Klick, malst direkt auf der Textur, speicherst das UV-Layout und lädst deine fertige Textur.
+- **Vorschaubilder** — Beim Verschieben im Zoom bleiben keine Schlieren mehr stehen.
+- **Live-Texturen** — Speicherst du eine geöffnete Textur neu, z. B. eine PSD in Photoshop, aktualisiert sie sich in der App von selbst. Das geht bei Vorschaubildern, Facepaint, Cinematic Studio und Waffenskins. Waffenskins öffnen jetzt auch PSD und DDS.
+- **Tickets** — Fertige Dateien lassen sich hinterlegen: Sie gehen von selbst ins Ticket, sobald die Rechnung bezahlt ist. Rechts im Ticket steht, ob der Kunde sie schon geladen hat.
+- **Regler** — Die Zahl neben einem Schieberegler lässt sich anklicken und selbst eintippen.
+
 # NOIR Clips 0.61.5
 
 27.12.2026 · Cinematic Studio, Waffenskins und Vorschaubilder

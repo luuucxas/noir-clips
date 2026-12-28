@@ -1,6 +1,6 @@
 {
-  "version": "0.61.5",
-  "notes": "Neu: Cinematic Studio (deine Kleidung als Video auf den Beat), Waffenskins und Vorschaubilder bis 8K. Dazu Notizen in Tickets und viele Verbesserungen im NVE Editor.",
+  "version": "0.61.6",
+  "notes": "Neu: Geöffnete Texturen aktualisieren sich von selbst, wenn du sie in Photoshop speicherst. Dazu ein größerer Waffenskin-Creator mit Aufsätzen und eine NVE Vorschau ohne grauen Schleier.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "5d66c36338880215b60c528c56387684c88631968df707365c117231a9169fb1",
-      "size": 102038016
+      "sha256": "c12843b61126522f006c58325cb1d452a64def0a1de41739da8766e4ad655b41",
+      "size": 102441984
     }
   ],
   "components": [
