@@ -1,6 +1,6 @@
 {
-  "version": "0.62.0",
-  "notes": "Neu: Anprobe – Outfits an der Figur als Link für Kunden, zum Drehen und Zoomen. Dazu eigene Schuhe, alle 46 Gesichter, Waffenskins per Code teilen und die Skin-Library.",
+  "version": "0.62.1",
+  "notes": "Anprobe für Kunden jetzt in echtem 3D: flüssig und scharf. Farben auf Kleidung stimmen wieder. Gespeicherte Figuren lassen sich direkt überschreiben.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "096207c2f2bef4e45381fd885a8286b9ec68102fbadeda60afc855cce2d9f994",
-      "size": 102618624
+      "sha256": "b10ac46dd42022beda189c1bf3fa9c595914fb3d38cd7ed0d1275c3c46cb59f5",
+      "size": 102747648
     }
   ],
   "components": [

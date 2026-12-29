@@ -1,8 +1,28 @@
+# NOIR Clips 0.62.1
+
+28.12.2026 · Neue Kundenseite und Figuren ändern
+
+- **Cinematic Studio** — Änderst du Gesicht, Frisur oder etwas anderes an einer gespeicherten Figur, bleibt sie ausgewählt. „Speichern“ überschreibt sie direkt. Für eine weitere wählst du „Neue Figur“.
+- **Anprobe** — Die Kundenseite ist neu: Das Studio füllt den ganzen Bildschirm und dreht sich mit, Bilder sind auch beim Drehen und Zoomen scharf. Klick bei bestehenden Anproben auf „Link aktualisieren“.
+- **Anprobe** — Der Kunde sieht die Figur jetzt in echtem 3D: flüssig beim Drehen und scharf bis ganz nah ran. Der Link ist auch viel schneller erstellt und endet jetzt mit dem Namen, im Browser-Tab steht das no!r-Logo.
+- **Anprobe** — Hüte, Brillen und Uhren sitzen jetzt an der richtigen Stelle. Haare verschwinden unter dem Hut wie im Spiel. Die Kundenseite hat einen glatten Studio-Hintergrund ohne Rauschen und läuft flüssiger.
+- **Vorschaubilder** — Kette und Haken passen sich der Größe der Kleidung an.
+- **Waffenskins** — In der Library kannst du Skins mit dem Mausrad heranzoomen und per Doppelklick auf den Namen umbenennen. Die Knöpfe stehen jetzt in einer Zeile.
+- **Waffenskins** — Deine Skins lassen sich mit „Zum NVE hinzufügen“ direkt in ein NVE übernehmen. Andere Waffen darin bleiben, wie sie sind.
+- **Anprobe** — Du kannst auf der Kundenseite viel näher heranzoomen und bis zur Hutspitze hochschieben. Haare werden an der Hutkante abgeschnitten wie in Durty und fallen darunter ganz normal. Stoff ist komplett matt, auch Schwarz. Dunkle Muster auf schwarzem Stoff sehen aus wie in der Textur.
+- **Anprobe** — Mehrere Charaktere in einer Anprobe: Mit „＋ Charakter“ kommt der nächste dazu, jeder mit eigener Figur und eigenem Outfit. „Alle nebeneinander zeigen“ stellt sie auf der Kundenseite zusammen.
+- **Anprobe** — Links laufen 90 Tage nach dem letzten Öffnen ab. Mit „Dauerhaft online“ bleiben sie, bis du sie löschst. Dunkle Haare, Haut und Stoffe sind heller ausgeleuchtet und Texturen beim Heranzoomen schärfer.
+- **Anprobe** — Neues Vorschaubild für den Link in Discord: das Outfit groß, dazu die Rückseite und zwei Details.
+- **Waffenskins** — In der UV-Ansicht direkt malen: Pinsel, Radierer, ganzes Teil füllen, Alt + Linksklick nimmt eine Farbe auf, Shift + Klick zieht eine gerade Linie. Alt + rechte Maustaste ziehen ändert die Pinselgröße.
+- **Waffenskins** — Aufsätze lassen sich wirklich abnehmen. Ohne Haken ist das Teil nicht mehr im Skin, im Spiel steckt dann das normale aus GTA. Der Schalldämpfer ist jetzt in der 3D-Ansicht zu sehen.
+- **Waffenskins** — Du wählst, ob der Skin im Spiel glänzend oder matt ist. Die fertige Textur hat jetzt 4096 × 4096 in BC7.
+- **Farben und Kanten** — Roter und beiger Stoff wurde bei eigener Hautfarbe wie Haut mit umgefärbt, Rot wurde fast schwarz. Jetzt wird nur noch echte Haut angepasst. Kanten von Kleidung sind im Studio und in der Anprobe glatt statt treppig.
+
 # NOIR Clips 0.62.0
 
 28.12.2026 · Anprobe und Waffenskins teilen
 
-- **Anprobe** — Neues Werkzeug fürs Team: ganze Outfits aus hinterlegten Produkten an einer Figur zusammenstellen und dem Kunden als Link schicken. Er dreht und zoomt im Browser und gibt jedes Outfit frei oder schreibt, was anders sein soll. Seine Antwort kommt ins Ticket.
+- **Anprobe** — Neues Werkzeug fürs Team: ganze Outfits aus hinterlegten Produkten an einer Figur zusammenstellen und dem Kunden als Link schicken. Er dreht und zoomt im Browser, ohne Anmeldung.
 - **Cinematic Studio** — Eigene Schuhe hinterlegen: YDD und Textur auswählen, Namen geben, fertig. Sie stehen dann bei jeder Figur und in der Anprobe zur Auswahl. Andere Schuhe machen aus deiner Figur keine neue mehr. Außerdem gehen jetzt bei jeder Figur alle 46 GTA-Gesichter, mit Nummer.
 - **Waffenskins** — Skins lassen sich jetzt teilen: Du bekommst einen kurzen Code, und wer ihn in der App einfügt, hat denselben Skin mit allen Ebenen.
 - **Skin-Library** — Neu unter Waffenskins: Skins von anderen ansehen, drehen und mit einem Klick übernehmen. Eigene Skins kommen hinein, sobald das Team sie geprüft hat.
