@@ -1,3 +1,34 @@
+# NOIR Clips 0.62.8
+
+29.12.2026 · Tattoos wie im Spiel
+
+- **Tattoo-Creator** — Größe und Drehung sehen jetzt genauso aus wie im Spiel, geprüft an GTA-eigenen Tattoos gegen Fotos aus dem Spiel.
+- **Tattoo-Creator** — Die Figur steht wie im Spiel, mit „Arme weg“ kommst du an die Seiten. Neue, aufgeräumte Oberfläche mit großer 3D-Ansicht.
+- **Tickets** — Closed-Tickets stehen in der Liste, und Bilder aus einem Ticket gehen direkt ins Showcase.
+- **Waffenskins** — Skins vom Team landen ohne Prüfung in der Library. Bei den Keys gibt es das neue Recht „Waffenskins prüfen“.
+- **Embroidery** — Der Weißpunkt wirkt jetzt, zu helles Weiß wird sichtbar dunkler.
+
+# NOIR Clips 0.62.7
+
+29.12.2026 · Eigene Haare und Outfits im Spotlight
+
+- **Cinematic Studio** — Eigene Haare: YDD und Textur dazulegen, für Männer und Frauen. Danach stehen sie bei den Haaren zur Auswahl und lassen sich färben.
+- **Anprobe** — Haare pro Charakter wählen und eigene Haare direkt dort hinzufügen.
+- **Kundenlink** — Bei mehreren Outfits stehen alle zusammen. Klickt der Kunde eins an, tritt es nach vorne ins Licht und die anderen werden dunkel.
+- **Kundenlink** — Die Kärtchen zeigen das ganze Outfit, dazu das richtige Logo.
+- **Vorschau** — Falten und Nähte bleiben beim Reinzoomen scharf.
+- **Waffenskins** — Farbfeld bei den Farben-Ebenen ist anklickbar.
+- **Waffenskins** — Freepaint: kein dunkler Rand mehr, wenn du mit derselben Farbe drübermalst.
+- **Waffenskins** — Mk2: Visier, Kompensator und Lampe sitzen an der richtigen Stelle.
+- **Waffenskins** — Vorschaubild ist auch ohne Aufsätze mittig.
+- **NVE Editor** — Mischen übernimmt immer alle Uhrzeiten und beide Regionen, auf Wunsch für alle Wetter. Die gewählte Quelle ist grau markiert.
+
+# NOIR Clips 0.62.6
+
+29.12.2026 · Haarfarbe in der Anprobe
+
+- **Anprobe** — Haare haben dieselbe Farbe wie im Cinematic Studio. Schwarz bleibt schwarz und wird nicht mehr grau oder bräunlich.
+
 # NOIR Clips 0.62.5
 
 29.12.2026 · Skins entfernen und mischen

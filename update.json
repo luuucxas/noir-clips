@@ -1,6 +1,6 @@
 {
-  "version": "0.62.5",
-  "notes": "Skins ganz entfernen, NVE- und Creator-Skins zusammen nutzen, Hautfarbe passt wieder zum Farbcode.",
+  "version": "0.62.8",
+  "notes": "Tattoos wie im Spiel, Closed-Tickets, Ticket-Bilder ins Showcase, Waffenskin-Recht, Weisspunkt",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "89df57eaa8b2aaa7a59cb20c8a95f750c9ee83e871d5d9bc6ba5ef000b3cf8ac",
-      "size": 102970368
+      "sha256": "cef51a0215e5c6c7b670a9aac848b198809d4f1d65fd7cc4659de32076531dcd",
+      "size": 102987264
     }
   ],
   "components": [
