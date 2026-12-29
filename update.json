@@ -1,6 +1,6 @@
 {
-  "version": "0.62.1",
-  "notes": "Anprobe für Kunden jetzt in echtem 3D: flüssig und scharf. Farben auf Kleidung stimmen wieder. Gespeicherte Figuren lassen sich direkt überschreiben.",
+  "version": "0.62.2",
+  "notes": "Waffenskins mit großen Bildern lassen sich wieder exportieren.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "b10ac46dd42022beda189c1bf3fa9c595914fb3d38cd7ed0d1275c3c46cb59f5",
-      "size": 102747648
+      "sha256": "0bf2612207e94e00ec3a133e9f2e3731563607f39768aa0c6b62a9ccfde64bea",
+      "size": 102747136
     }
   ],
   "components": [

@@ -1,3 +1,9 @@
+# NOIR Clips 0.62.2
+
+29.12.2026 · Export großer Waffenskins
+
+- **Waffenskins** — Skins mit vielen oder großen Bildern lassen sich wieder exportieren. Vorher kam „noir-skins.json ist zu groß“.
+
 # NOIR Clips 0.62.1
 
 28.12.2026 · Neue Kundenseite und Figuren ändern
