@@ -1,3 +1,18 @@
+# NOIR Clips 0.62.4
+
+29.12.2026 · Skins aus anderen RPFs und Hair Scale
+
+- **Waffenskins** — Aus RPF übertragen: Lade eine andere RPF mit Waffenskins, und der Skin wird auf deine Waffen übertragen. Das Programm erkennt selbst, wo welcher Teil der Textur auf der Waffe sitzt.
+- **Waffenskins** — Der übertragene Skin ist eine normale Ebene, die du weiter bearbeiten kannst. Ein Skin geht auch auf eine andere Pistole.
+- **Anprobe** — Hair Scale wie im Spiel: Mit Hut legen sich die Haare an den Kopf an, über dieselben Haar-Knochen wie in GTA.
+- **Anprobe** — Kein Loch mehr an der Stirn unter dem Hut, und die Ohren werden nicht mehr eingedrückt.
+
+# NOIR Clips 0.62.3
+
+29.12.2026 · Visier auf der Mk II
+
+- **Waffenskins** — Auf der Pistole Mk II ist das Visier wieder zu sehen. Aufsätze, die frühere Versionen in einem NVE versteckt haben, tauchen wieder auf, sobald du die Skins noch einmal übernimmst.
+
 # NOIR Clips 0.62.2
 
 29.12.2026 · Export großer Waffenskins

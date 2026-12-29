@@ -1,6 +1,6 @@
 {
-  "version": "0.62.2",
-  "notes": "Waffenskins mit großen Bildern lassen sich wieder exportieren.",
+  "version": "0.62.4",
+  "notes": "Skins aus anderen RPFs übertragen, Hair Scale wie im Spiel, kein Loch mehr unter dem Hut.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "0bf2612207e94e00ec3a133e9f2e3731563607f39768aa0c6b62a9ccfde64bea",
-      "size": 102747136
+      "sha256": "09b2cd4ad67ecd4c30448239bd54f5327a99363484b5138a47cee366bb2ce9be",
+      "size": 102941184
     }
   ],
   "components": [
