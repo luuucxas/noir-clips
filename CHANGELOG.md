@@ -1,3 +1,41 @@
+# NOIR Clips 0.63.3
+
+29.12.2026 · Kein Loch im Ausschnitt
+
+- **Anprobe** — Kein Loch mehr am Hals und an der Schulter, wenn ein Oberteil einen weiten Ausschnitt oder einen offenen Kragen hat.
+- **Kundenseite** — Aktualisierst du eine Anprobe, sieht der Kunde das nach wenigen Sekunden auf der offenen Seite. Er muss nichts neu laden.
+- **Kundenseite** — Klick auf eine Figur in der Gruppe holt sie ins Spotlight. Die Leiste rechts ist kleiner und dezenter, Doppelklick zoomt nicht mehr hinein.
+
+# NOIR Clips 0.63.2
+
+29.12.2026 · Besserer Blick in der Anprobe
+
+- **Anprobe** — Der Blick kommt jetzt leicht von oben statt von unten, Röcke wirken nicht mehr zu kurz. Gilt auch auf der Kundenseite.
+- **Anprobe** — Mit der rechten Maustaste drehst du frei, auch von oben und unten. Die mittlere Taste verschiebt.
+- **Anprobe** — Kein dunkler Fleck mehr in Rockfalten, und keine Flecken oder Streifen mehr bei Kleidung mit doppelten Flächen.
+
+# NOIR Clips 0.63.1
+
+29.12.2026 · Schuhe beim Gehen
+
+- **Cinematic Studio** — Die Schuhspitzen knicken beim Gehen nicht mehr nach oben. Betroffen waren mehrere Gänge bei Frau und Mann.
+
+# NOIR Clips 0.63.0
+
+29.12.2026 · Arme und Beine passen sich an
+
+- **Anprobe** — Arme und Oberkörper passen sich jedem Oberteil von selbst an, nichts bohrt sich mehr durch den Stoff.
+- **Anprobe** — Neu: „Beine“. Unter einem Rock sind automatisch normale Beine statt der Hose, oder du stellst es selbst ein.
+- **Cinematic Studio** — Arme und Beine passen sich auch hier an, auch beim Gehen.
+- **Haare** — Eigene Haare lassen sich färben: Klick auf eine Farbe reicht.
+
+# NOIR Clips 0.62.9
+
+29.12.2026 · Library-Bilder mittig
+
+- **Waffenskins** — Alle Bilder in der Library sitzen jetzt genau in der Mitte, auch bei schon hochgeladenen Skins.
+- **Waffenskins** — Beim Drehen in der Library wird das Magazin unten nicht mehr abgeschnitten.
+
 # NOIR Clips 0.62.8
 
 29.12.2026 · Tattoos wie im Spiel

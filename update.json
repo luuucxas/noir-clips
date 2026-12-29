@@ -1,6 +1,6 @@
 {
-  "version": "0.62.8",
-  "notes": "Tattoos wie im Spiel, Closed-Tickets, Ticket-Bilder ins Showcase, Waffenskin-Recht, Weisspunkt",
+  "version": "0.63.3",
+  "notes": "Kein Loch mehr am Hals bei weiten Ausschnitten. Kundenseite aktualisiert sich von selbst.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "cef51a0215e5c6c7b670a9aac848b198809d4f1d65fd7cc4659de32076531dcd",
-      "size": 102987264
+      "sha256": "6be2e18bd4a5c614ec84ae415e248bca0043df30a856ad19af9a068c23c270b2",
+      "size": 103041536
     }
   ],
   "components": [
