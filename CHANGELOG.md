@@ -1,3 +1,12 @@
+# NOIR Clips 0.62.5
+
+29.12.2026 · Skins entfernen und mischen
+
+- **Waffenskins** — Skin entfernen: Die Waffe ist im Spiel wieder die normale aus GTA. Mit „Zum NVE hinzufügen“ verschwindet der Skin auch aus deinem NVE.
+- **NVE Editor** — Waffenskins bearbeiten geht jetzt immer, auch wenn schon Skins aus dem Creator im NVE stecken. Beides bleibt nebeneinander erhalten.
+- **NVE Editor** — Creator-Skins lassen sich vor dem Export mit einem Klick wieder rausnehmen.
+- **Anprobe** — Die Hautfarbe passt wieder zum Farbcode, im Gesicht genauso wie am Hals.
+
 # NOIR Clips 0.62.4
 
 29.12.2026 · Skins aus anderen RPFs und Hair Scale
