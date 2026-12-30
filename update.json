@@ -1,6 +1,6 @@
 {
-  "version": "0.64.0",
-  "notes": "Neu: eigene Suche mit Strg + F. Der Clip-Sound im Video Edit läuft nach dem Export nicht mehr hinterher.",
+  "version": "0.64.2",
+  "notes": "Neu: Ankündigungen für Discord schreiben und vom Bot posten lassen, auch nachträglich änderbar. Der Bot braucht dafür das neueste Update.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "cb1ea16a9be87a828541f2ebef4c0c6d757c3b43bc84d1460e7e04607abfae24",
-      "size": 103188480
+      "sha256": "6b39424f9ba0ea01ef5db83e312334e03e215a4f21b042302f844b2a709cd7db",
+      "size": 103246336
     }
   ],
   "components": [

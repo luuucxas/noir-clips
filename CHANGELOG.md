@@ -1,3 +1,20 @@
+# NOIR Clips 0.64.2
+
+30.12.2026 · Ankündigungen für Discord
+
+- **Ankündigungen** — Neuer Bereich im Team: Ankündigungen für Discord schreiben, rechts genau ansehen und vom Bot posten lassen, als Embed oder als normale Nachricht.
+- **Ankündigungen** — Mit Bildern, Buttons, Emojis von deinem Server und Ping. Der Ping steht mit im Kasten.
+- **Ankündigungen** — Gepostete kannst du hier wieder öffnen, ändern oder löschen. Beim Ändern wird niemand noch einmal gepingt.
+- **Keys** — Neues Recht „Ankündigungen“. Es ist extra und kommt nicht automatisch mit „Verwaltung“ dazu.
+
+# NOIR Clips 0.64.1
+
+30.12.2026 · Vorschau angepinnt im Ticket
+
+- **Anprobe** — Ist ein Ticket ausgewählt, pinnt der Bot die Vorschau dort an und hält sie bei jedem Speichern aktuell. Es bleibt immer bei einer Nachricht pro Ticket.
+- **Anprobe** — Der Kunde antwortet direkt im Ticket mit „Passt so“ oder „Änderung“. Den Stand siehst du im Ticket und hier in der Anprobe.
+- **Anprobe** — „Neu posten“ schickt die Vorschau noch einmal ganz unten ins Ticket, falls sie untergegangen ist.
+
 # NOIR Clips 0.64.0
 
 30.12.2026 · Suche mit Strg + F und Ton im Export
