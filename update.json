@@ -1,6 +1,6 @@
 {
-  "version": "0.64.2",
-  "notes": "Neu: Ankündigungen für Discord schreiben und vom Bot posten lassen, auch nachträglich änderbar. Der Bot braucht dafür das neueste Update.",
+  "version": "0.64.3",
+  "notes": "Behoben: Dunkle Flecken bei Kleidung mit doppelten Flächen in Vorschaubilder, Studio und Anprobe.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "6b39424f9ba0ea01ef5db83e312334e03e215a4f21b042302f844b2a709cd7db",
-      "size": 103246336
+      "sha256": "02a52a5c82a134b8a53c612547aac3f63842c37ea7680a0fd07491da88290437",
+      "size": 103247360
     }
   ],
   "components": [

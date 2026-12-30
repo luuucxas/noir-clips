@@ -1,3 +1,10 @@
+# NOIR Clips 0.64.3
+
+30.12.2026 · Keine dunklen Flecken mehr
+
+- **Vorschaubilder** — Kleidung mit doppelten Flächen (außen und innen) zeigt keine dunklen Flecken und Schuppen mehr.
+- **Studio & Anprobe** — Dort konnte dasselbe passieren und Kleidung zu dunkel aussehen. Ist mit behoben, auch auf der Seite für Kunden.
+
 # NOIR Clips 0.64.2
 
 30.12.2026 · Ankündigungen für Discord
