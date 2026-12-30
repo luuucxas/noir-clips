@@ -1,3 +1,15 @@
+# NOIR Clips 0.64.5
+
+30.12.2026 · Schalldämpfer mit Skin
+
+- **Waffenskins** — Schalldämpfer, Taschenlampe und Holo haben jetzt auch „Mit Skin“: Das Motiv der Waffe läuft auf dem Aufsatz weiter, in der Ansicht und im Spiel.
+
+# NOIR Clips 0.64.4
+
+30.12.2026 · Wasser bleibt beim FPS Boost
+
+- **NVE** — „FPS Boost“ und „Reflexionen entfernen“ lassen das Wasser nicht mehr verschwinden. Hat ein NVE die Wasser-Spiegelung selbst auf 0, kommt sie auf GTA-Standard.
+
 # NOIR Clips 0.64.3
 
 30.12.2026 · Keine dunklen Flecken mehr

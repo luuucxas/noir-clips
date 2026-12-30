@@ -1,6 +1,6 @@
 {
-  "version": "0.64.3",
-  "notes": "Behoben: Dunkle Flecken bei Kleidung mit doppelten Flächen in Vorschaubilder, Studio und Anprobe.",
+  "version": "0.64.5",
+  "notes": "Neu: Schalldämpfer, Taschenlampe und Holo können den Skin der Waffe tragen.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "02a52a5c82a134b8a53c612547aac3f63842c37ea7680a0fd07491da88290437",
-      "size": 103247360
+      "sha256": "dbbf17a870acb25363652ff770c53c383745ce443d75af5c9f5fc98cdd561868",
+      "size": 103296000
     }
   ],
   "components": [
