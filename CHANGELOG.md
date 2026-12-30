@@ -1,3 +1,9 @@
+# NOIR Clips 0.64.6
+
+30.12.2026 · Figuren versetzt
+
+- **Anprobe** — Ab 6 Figuren steht die hintere Reihe jetzt versetzt in den Lücken, damit man alle Outfits sieht
+
 # NOIR Clips 0.64.5
 
 30.12.2026 · Schalldämpfer mit Skin
