@@ -1,3 +1,17 @@
+# NOIR Clips 0.64.8
+
+30.12.2026 · Kürzeres Embed im Ticket
+
+- **Anprobe** — Das Embed im Ticket ist kürzer: nur noch Bild, letzte Änderung und der Knopf „Kleidungsvorschau ansehen“
+
+# NOIR Clips 0.64.7
+
+30.12.2026 · Waffenskins: Spiegeln und gerade Linie
+
+- **Waffenskins** — Freepaint und Face Paint malen jetzt auch auf den Rand am Magazin und alle anderen Flächen, die nach oben, unten, vorne oder hinten zeigen
+- **Waffenskins** — Neu: Gerade Linie. Ziehen zeigt die Linie, Loslassen malt sie (Taste L)
+- **Waffenskins** — Neu: Spiegeln. Farben und Bilder von links spiegelverkehrt nach rechts übertragen oder umgekehrt
+
 # NOIR Clips 0.64.6
 
 30.12.2026 · Figuren versetzt

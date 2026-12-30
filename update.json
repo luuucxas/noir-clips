@@ -1,6 +1,6 @@
 {
-  "version": "0.64.6",
-  "notes": "Ab 6 Figuren steht die hintere Reihe in der Anprobe jetzt versetzt in den Lücken.",
+  "version": "0.64.8",
+  "notes": "Das Embed mit der Vorschau im Ticket ist kürzer. Bringt auch die Neuerungen aus 0.64.7 mit: Waffenskins spiegeln, gerade Linie und Malen am Magazin.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "dfda2c78fb8964ea08a08c00d19b23e61d146f3990fd157f9d2e4fa37542945c",
-      "size": 103296512
+      "sha256": "87f7289ee165826483871a3d1c8d16c3ae3487404bcca8cb80ed80dd7ac280c3",
+      "size": 103312896
     }
   ],
   "components": [
