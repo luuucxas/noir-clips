@@ -1,3 +1,27 @@
+# NOIR Clips 0.63.6
+
+29.12.2026 · Eigene Arme
+
+- **Anprobe** — Neues Feld „Arme“: GTA-Varianten oder eigene, z. B. mit Handschuhen oder Tattoos. YDD und Textur zusammen auswählen.
+- **Anprobe** — Eigene Arme übernehmen den Hautton der Figur. Fehlt ein Stück, z. B. der Oberarm bei einer Weste, kommt dort normale Haut dazu.
+- **Cinematic Studio** — Eigene Arme lassen sich auch hier hinterlegen und mit der Figur speichern.
+
+# NOIR Clips 0.63.5
+
+29.12.2026 · Saubere Halsnaht, scharfe Library
+
+- **Anprobe** — Kein Loch mehr zwischen Hals und Brust, auch nicht bei Westen und offenen Sakkos. Achseln und Ellenbogen bleiben sauber.
+- **Anprobe** — Das Vorschaubild in Discord zeigt rechts jetzt die ganze Figur statt nur der Schuhe.
+- **Waffenskins** — Beim Reinzoomen in der Library ist jede Stelle scharf, auch auf der Mk II.
+- **Keys** — Neues Recht „Skins ohne Limit hochladen“. Wer Skins annehmen darf, hat ohnehin kein Limit mehr.
+- **Verwaltung** — Produkte und Kategorien legst du über einen Button an, und bei jedem Produkt kannst du YDD-Dateien hinterlegen.
+
+# NOIR Clips 0.63.4
+
+29.12.2026 · Recht für Waffenskins
+
+- **Keys** — Das Recht „Waffenskins annehmen“ steht jetzt bei den Team-Rechten. Vorher hieß es „Waffenskins prüfen“ und stand bei den Werkzeugen.
+
 # NOIR Clips 0.63.3
 
 29.12.2026 · Kein Loch im Ausschnitt
