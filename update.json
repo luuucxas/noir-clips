@@ -1,6 +1,6 @@
 {
-  "version": "0.63.9",
-  "notes": "Keine grauen Streifen und hellen Kanten mehr auf dunklen Waffenskins.",
+  "version": "0.64.0",
+  "notes": "Neu: eigene Suche mit Strg + F. Der Clip-Sound im Video Edit läuft nach dem Export nicht mehr hinterher.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "f7d0954ffe3f79d741487121e56586618b7ea28d006444e95b49f2be439fca66",
-      "size": 103162368
+      "sha256": "cb1ea16a9be87a828541f2ebef4c0c6d757c3b43bc84d1460e7e04607abfae24",
+      "size": 103188480
     }
   ],
   "components": [

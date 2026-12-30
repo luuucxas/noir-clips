@@ -1,3 +1,12 @@
+# NOIR Clips 0.64.0
+
+30.12.2026 · Suche mit Strg + F und Ton im Export
+
+- **Suche** — Strg + F öffnet jetzt eine eigene Suche: Tickets, Kunden, Produkte, Rechnungen, Transkripte, Order Backups und alle Bereiche. Enter springt direkt hin.
+- **Suche** — Unter „Auf dieser Seite“ findest du auch Text im offenen Ticket oder Transkript.
+- **Video Edit** — Der Clip-Sound läuft nach dem Export nicht mehr hinterher. Bei Aufnahmen mit z. B. 165 FPS ging an jedem Schnitt ein Bild verloren.
+- **Video Edit** — Beim Hochskalieren steckte derselbe Fehler, der ist mit behoben.
+
 # NOIR Clips 0.63.9
 
 30.12.2026 · Saubere Waffenskins
