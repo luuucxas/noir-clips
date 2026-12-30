@@ -1,3 +1,10 @@
+# NOIR Clips 0.63.9
+
+30.12.2026 · Saubere Waffenskins
+
+- **Waffenskins** — Schwarz ist im Spiel jetzt schwarz: Die grauen Streifen auf Schlitten, Abzug und Rückseite und die hellen Linien an den Kanten sind weg.
+- **Waffenskins** — „Glänzend“ hat jetzt einen weichen Lichtverlauf statt eines Marmor-Musters.
+
 # NOIR Clips 0.63.8
 
 30.12.2026 · NVE Editor oder Creator

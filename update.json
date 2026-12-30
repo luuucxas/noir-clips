@@ -1,6 +1,6 @@
 {
-  "version": "0.63.8",
-  "notes": "Du wählst, woher die Waffenskins kommen, und weiße Reste im Spiel sind weg.",
+  "version": "0.63.9",
+  "notes": "Keine grauen Streifen und hellen Kanten mehr auf dunklen Waffenskins.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "ec1d0c16463ea713e2067f3877f00754e65c547cbf6880e27d6b4037141575c0",
-      "size": 103145984
+      "sha256": "f7d0954ffe3f79d741487121e56586618b7ea28d006444e95b49f2be439fca66",
+      "size": 103162368
     }
   ],
   "components": [
