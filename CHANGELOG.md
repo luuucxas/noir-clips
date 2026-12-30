@@ -1,3 +1,20 @@
+# NOIR Clips 0.63.8
+
+30.12.2026 · NVE Editor oder Creator
+
+- **NVE Editor** — Unter „Zusätze“ wählst du jetzt, woher die Waffenskins kommen: NVE Editor, Creator oder Beide.
+- **Waffenskins** — Schwarze Skins haben im Spiel keine weißen Reste mehr: Gefärbte Aufsätze von einem früheren Skin werden beim Austauschen mit entfernt.
+- **Waffenskins** — Liegt im selben Ordner noch ein anderes Paket mit Waffenskins, sagt der Export Bescheid. Bisher hat das Spiel beide vermischt.
+
+# NOIR Clips 0.63.7
+
+30.12.2026 · Outfit in Bewegung und Modell-Prüfung
+
+- **Anprobe** — Beim Kunden gibt es unten den Knopf „Gehen“: Das Outfit läuft mit der echten Animation aus GTA, auch bei mehreren Charakteren zusammen und auf dem Handy. Aktualisiere bestehende Links einmal, dann ist der Knopf auch dort da.
+- **Anprobe** — Neuer Knopf „Prüfen“ bei jedem Teil: zeigt vor dem Verschicken, ob Haut durchschaut, Stoff beim Gehen reißt, Flächen doppelt sind oder nach innen zeigen, Gewichte fehlen und ob Textur, Größe und Dateinamen passen. Fundstellen lassen sich rot auf der Figur anzeigen.
+- **Anprobe** — „Prüfen“ nennt bei Oberteilen auch, welche Arme aus GTA dazu passen.
+- **Tickets** — War eine Anprobe dem Ticket zugewiesen, hat das Transkript beim Schließen den Knopf „Kleidungsvorschau ansehen“.
+
 # NOIR Clips 0.63.6
 
 29.12.2026 · Eigene Arme

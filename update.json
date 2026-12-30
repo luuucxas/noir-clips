@@ -1,6 +1,6 @@
 {
-  "version": "0.63.6",
-  "notes": "Eigene Arme für Anprobe und Studio, z. B. mit Handschuhen oder Tattoos.",
+  "version": "0.63.8",
+  "notes": "Du wählst, woher die Waffenskins kommen, und weiße Reste im Spiel sind weg.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "dedb55be4d6f206e2e03ea6302e891240ad3b14cbb635e5fd71e84047f7660fe",
-      "size": 103054336
+      "sha256": "ec1d0c16463ea713e2067f3877f00754e65c547cbf6880e27d6b4037141575c0",
+      "size": 103145984
     }
   ],
   "components": [
