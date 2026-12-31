@@ -1,6 +1,6 @@
 {
-  "version": "0.64.8",
-  "notes": "Das Embed mit der Vorschau im Ticket ist kürzer. Bringt auch die Neuerungen aus 0.64.7 mit: Waffenskins spiegeln, gerade Linie und Malen am Magazin.",
+  "version": "0.64.9",
+  "notes": "Waffenskins: auf beiden Seiten malen, Ebenenliste, saubere Kanten beim Malen und der richtige Skin auf dem Schalldämpfer.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "87f7289ee165826483871a3d1c8d16c3ae3487404bcca8cb80ed80dd7ac280c3",
-      "size": 103312896
+      "sha256": "5e96cd4c5b9690b80b40a1701165ad6a17da4c06a521c8f72a1a9cd2f4b6f56f",
+      "size": 103328768
     }
   ],
   "components": [

@@ -1,3 +1,13 @@
+# NOIR Clips 0.64.9
+
+30.12.2026 · Waffenskins: beide Seiten und Ebenenliste
+
+- **Waffenskins** — Neu: Auf beiden Seiten malen. Solange der Knopf an ist, landet jeder Strich gespiegelt auch auf der anderen Seite
+- **Waffenskins** — Neu: Ebenenliste rechts oben. Sie zeigt alle Ebenen von oben nach unten, auf welcher du gerade bist und auf welchen Teilen sie liegen
+- **Waffenskins** — Linien und Striche in Freepaint haben jetzt saubere Kanten statt Zacken
+- **Waffenskins** — Nach dem Spiegeln bleiben keine weißen Flecken mehr
+- **Waffenskins** — Schalldämpfer mit Skin zeigte manchmal das Motiv vom vorher geöffneten Skin
+
 # NOIR Clips 0.64.8
 
 30.12.2026 · Kürzeres Embed im Ticket
