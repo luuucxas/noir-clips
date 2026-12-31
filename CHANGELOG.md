@@ -1,3 +1,11 @@
+# NOIR Clips 0.65.0
+
+31.12.2026 · Ebenen löschen, schärfere Aufsätze, Musik
+
+- **Waffenskins** — Ebenen löschen: Papierkorb in der Ebenenliste oder Entf-Taste, Strg+Z holt sie zurück
+- **Waffenskins** — Schalldämpfer, Taschenlampe und Holo mit Skin haben jetzt viermal so viele Bildpunkte (2048 x 2048, BC7) und sind so scharf wie die Waffe
+- **Musik** — Songs per YouTube-Link lassen sich wieder hinzufügen (vorher kam „Die Audiodatei konnte nicht gelesen werden“)
+
 # NOIR Clips 0.64.9
 
 30.12.2026 · Waffenskins: beide Seiten und Ebenenliste

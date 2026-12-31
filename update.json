@@ -1,6 +1,6 @@
 {
-  "version": "0.64.9",
-  "notes": "Waffenskins: auf beiden Seiten malen, Ebenenliste, saubere Kanten beim Malen und der richtige Skin auf dem Schalldämpfer.",
+  "version": "0.65.0",
+  "notes": "Ebenen im Waffenskin löschen, schärfere Aufsätze und Songs per YouTube-Link gehen wieder.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "5e96cd4c5b9690b80b40a1701165ad6a17da4c06a521c8f72a1a9cd2f4b6f56f",
-      "size": 103328768
+      "sha256": "c2d7039a1eb21e6d39bbf3bf0364f988af6121202d87ca515050f782e3757b83",
+      "size": 103333376
     }
   ],
   "components": [
