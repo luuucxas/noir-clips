@@ -1,3 +1,26 @@
+# NOIR Clips 0.65.3
+
+31.12.2026 · German Roads, Skinny Arms und neue NVE-Oberfläche
+
+- **NVE** — Neuer Zusatz „German Roads“: Anhaken genügt, der Client lädt das Straßen-Paket selbst und behebt dabei die gelben Flächen auf entfernten Straßen
+- **NVE** — Eigene Mod-Pakete lassen sich einbauen und wieder entfernen
+- **NVE** — Neuer Zusatz „Skinny Arms“: dünnere Arme (0–15) beim männlichen Charakter, Tattoos bleiben sichtbar
+- **NVE** — Neuer Zusatz „Farlods“: Ferne Berge verschwinden, statt bei Nodirect schwarz zu sein
+- **NVE** — Neue Oberfläche: Vorschau, Uhrzeiten und Regler passen zusammen ins Fenster, Bereiche links als Liste, Farbe und Stärke in einer Zeile, Wetter getrennt nach „Im Spiel“ und „Nicht im Spiel“
+- **NVE** — Vorschau: Kein Nebelstreifen mehr vor der Stadt. Der Nebel beginnt in der Ferne wie im Spiel, vorne ist die Sicht klar
+- **NVE** — FPS-Boost-Dateien werden jetzt überall im Pack erkannt, nicht nur im Ordner fpsboost
+- **NVE** — „Zum NVE hinzufügen“ stellt die Waffenskins jetzt auf „Creator“ statt auf „Beide“
+- **Waffenskins** — Skins auf Schalldämpfern sind in der 3D-Ansicht scharf statt verpixelt
+- **Anprobe** — Kurze Oberteile sitzen sauber im Rock: kein Bauch mehr über dem Rock, keine zerrissenen Schleifen und keine Zacken am Bund
+- **Zugänge** — Discord-Bilder in der Key-Liste sind immer aktuell, auch wenn jemand sein Bild wechselt
+- **Bot** — Die Rechnung zeigt „Deine Bestellung ist fertig“, wenn eine Bestellung für nach der Zahlung hinterlegt ist
+
+# NOIR Clips 0.65.2
+
+31.12.2026 · Export mit Musik repariert
+
+- **Export** — Export mit Musik neu gebaut: Der Clip wird erst wie ohne Musik geschnitten, die Musik kommt danach dazu. Vorher blieb der Export mit Musik stehen
+
 # NOIR Clips 0.65.1
 
 31.12.2026 · Export bleibt nicht mehr hängen

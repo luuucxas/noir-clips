@@ -1,6 +1,6 @@
 {
-  "version": "0.65.1",
-  "notes": "Der Export bleibt nicht mehr hängen und Musik läuft immer bis zum Ende des Clips.",
+  "version": "0.65.3",
+  "notes": "German Roads und Skinny Arms zum Anhaken, dazu eine neue NVE-Oberfläche.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -27,10 +27,16 @@
       "size": 90099712
     },
     {
+      "path": "nve/arms.rpf",
+      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/arms.rpf",
+      "sha256": "c5bfc7a0243f3cfe9c8937a5af3c6493d8cbc16e1db228d14bdd38a69fa4f8ad",
+      "size": 4246016
+    },
+    {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "528c0669294a91f5c432144e151d32dcb49f2e76be6dc251d4f1e70c37b5a7ee",
-      "size": 103341056
+      "sha256": "56607c296f2933a3b135b8ad3842456871a04cde792696fc7c1534b9135fda66",
+      "size": 103452160
     }
   ],
   "components": [
