@@ -1,3 +1,10 @@
+# NOIR Clips 0.65.1
+
+31.12.2026 · Export bleibt nicht mehr hängen
+
+- **Export** — Bleibt der Export stehen, wird er nach einer Minute beendet und der Clip mit dem Prozessor statt der Grafikkarte neu gemacht
+- **Export** — Musik läuft jetzt immer bis zum Ende des Clips, auch wenn der Spielton früher aufhört
+
 # NOIR Clips 0.65.0
 
 31.12.2026 · Ebenen löschen, schärfere Aufsätze, Musik

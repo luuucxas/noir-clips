@@ -1,6 +1,6 @@
 {
-  "version": "0.65.0",
-  "notes": "Ebenen im Waffenskin löschen, schärfere Aufsätze und Songs per YouTube-Link gehen wieder.",
+  "version": "0.65.1",
+  "notes": "Der Export bleibt nicht mehr hängen und Musik läuft immer bis zum Ende des Clips.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -29,8 +29,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "c2d7039a1eb21e6d39bbf3bf0364f988af6121202d87ca515050f782e3757b83",
-      "size": 103333376
+      "sha256": "528c0669294a91f5c432144e151d32dcb49f2e76be6dc251d4f1e70c37b5a7ee",
+      "size": 103341056
     }
   ],
   "components": [
