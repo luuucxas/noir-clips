@@ -1,3 +1,17 @@
+# NOIR Clips 0.65.5
+
+01.01.2027 · NVE-Vorschau mit echter Landschaft, Uhrzeit und Himmel-Video
+
+- **NVE Editor** — Neu: Uhrzeit frei ziehen – der Balken zeigt den ganzen Tag, und du siehst jede Minute statt nur die 13 festen Zeitpunkte
+- **NVE Editor** — Neu: „Sonne“ und „Mond“ in der Vorschau – ein Klick, und die Kamera schaut genau hin. Der Mond ist das echte Bild aus deinem NVE
+- **NVE Editor** — Neu: Himmel als Video speichern – ganzer Tag, Abend oder eine Uhrzeit, quer oder hoch für TikTok
+- **NVE Editor** — Neu: Die Vorschau zeigt jetzt den Ausblick vom Mount Chiliad mit der echten Landschaft aus GTA statt der grauen Stadt. Mit „360°“ dreht sich die Kamera einmal rundum, auch im Video
+- **NVE Editor** — Die Sterne in der Vorschau sind jetzt die echten aus deinem NVE, so zusammengesetzt wie im Spiel
+- **NVE Editor** — Neu: Bei Weihnachten liegt in der Vorschau Schnee, und bei allen Schnee-Wettern fallen Flocken
+- **NVE Editor** — Behoben: Beim Mischen übernimmt „Wolken“ jetzt alles – clouds.xml, cloudkeyframes.xml, die Einträge in weather.xml und alle Cloud-Werte aus den Timecycles
+- **NVE Editor** — Himmel, Nebel und Mondbahn in der Vorschau sind viel näher am Spiel, dazu Schatten, echte Bäume, Felsen und mehr Details in der Landschaft
+- **NVE Editor** — Motion Blur lässt sich jetzt feiner und schwächer einstellen
+
 # NOIR Clips 0.65.4
 
 01.01.2027 · Arme, Effekte, Tracer und neue Werkzeuge

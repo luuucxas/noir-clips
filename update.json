@@ -1,6 +1,6 @@
 {
-  "version": "0.65.4",
-  "notes": "Armfarbe, Effekt an der Figur, eigene Tracer, Motion Blur, Laternen und Ampeln aus, Normal Map und DDS Creator",
+  "version": "0.65.5",
+  "notes": "NVE-Vorschau mit echter Landschaft vom Mount Chiliad, freier Uhrzeit, Sonne und Mond, echten Sternen und Himmel-Video. Wolken mischen übernimmt jetzt alles.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "13d443c46c899ac35e28a7e8479f989ee94e55334516f62092b0fcd5e83bc9cd",
-      "size": 103988736
+      "sha256": "8ae6cbf3a11f8be00b46b485d922ba96547a4087ebd6671894e7988fa6a4c922",
+      "size": 104122368
     }
   ],
   "components": [
