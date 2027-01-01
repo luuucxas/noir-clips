@@ -1,3 +1,14 @@
+# NOIR Clips 0.65.7
+
+02.01.2027 · Kleiderschrank zum Drehen, saubere Waffenskins
+
+- **Waffenskins** — Behoben: Keine gelben oder roten Flecken mehr hinten am Visier und am Magazinboden. Den Skin dafür einmal neu exportieren
+- **Fraktionskleiderschrank** — Neu: Jedes Kleidungsstück lässt sich in der Einzelansicht drehen und zoomen. Dafür einmal „Link aktualisieren“ drücken
+- **Fraktionskleiderschrank** — Neu: Auf dem Laufsteg stehen die Nummern neben der Figur, mit Linie zum Kleidungsstück. Die Liste geht von oben nach unten: Hut, Oberteil, Hose, Schuhe
+- **Fraktionskleiderschrank** — Eigene Kleiderbügel mit Logo, Kleidung hängt gerade, der Stoff ist matt, und alles ist nur noch in Weiß und Dunkelgrau
+- **Skin-Library** — Wer Waffenskins annehmen darf, kann jetzt auch Skins von anderen löschen
+- **Tickets** — Erledigte Tickets rutschen sofort ans Ende ihrer Kategorie
+
 # NOIR Clips 0.65.6
 
 01.01.2027 · Fraktionskleiderschrank
