@@ -1,6 +1,6 @@
 {
-  "version": "0.65.3",
-  "notes": "German Roads und Skinny Arms zum Anhaken, dazu eine neue NVE-Oberfläche.",
+  "version": "0.65.4",
+  "notes": "Armfarbe, Effekt an der Figur, eigene Tracer, Motion Blur, Laternen und Ampeln aus, Normal Map und DDS Creator",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "56607c296f2933a3b135b8ad3842456871a04cde792696fc7c1534b9135fda66",
-      "size": 103452160
+      "sha256": "13d443c46c899ac35e28a7e8479f989ee94e55334516f62092b0fcd5e83bc9cd",
+      "size": 103988736
     }
   ],
   "components": [

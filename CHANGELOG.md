@@ -1,3 +1,22 @@
+# NOIR Clips 0.65.4
+
+01.01.2027 · Arme, Effekte, Tracer und neue Werkzeuge
+
+- **NVE Editor** — Neu: Armfarbe für den männlichen Charakter – schwarz, weiß oder eigene Farbe, mit und ohne Skinny Arms. Mit „Fest in die Arme einbauen“ klappt es auch auf Servern mit eigener Hauttextur. Nur für dich sichtbar
+- **NVE Editor** — Neu: Effekt an der Figur (Test) – Funkeln, Schnee, Feuer oder Geschenke bei jedem Schritt. Die Spur bleibt kurz in der Luft stehen und verglüht. Farbe, Größe und Menge sind einstellbar, auf Wunsch schwebt er über dem Kopf
+- **NVE Editor** — Neu: Eigene Tracer – Farbe, Dicke, Leuchtkraft und Form der Schüsse, z. B. Laser, Blaster, Welle, Spirale oder Blitz, mit leuchtender Spur und Vorschau bei Tag und Nacht
+- **NVE Editor** — Neu: Weicher Motion Blur mit einstellbarer Stärke, der der Bewegung folgt
+- **NVE Editor** — Neu: „Laternen und Flutlicht aus“ – Straßenlaternen, Masten und Strahler leuchten nicht mehr. Geht bei „FPS Boost“ und „Straßenlichter entfernen“ automatisch mit an
+- **NVE Editor** — Neu: „Ampeln aus“ – Rot, Gelb und Grün leuchten nicht mehr
+- **NVE Editor** — Behoben: „FPS Boost“ und „Autolichter“ schalten jetzt auch die Lampen und den Lichtschein von Autos und Motorrädern aus, sie blenden nicht mehr
+- **NVE Editor** — Der Knopf „Zusätze“ heißt jetzt „Features“ und ist in Abschnitte aufgeteilt
+- **NVE Editor** — Nach dem Export öffnet sich der Ordner nicht mehr von selbst. Unten rechts kommt eine kleine Meldung mit „Im Ordner zeigen“
+- **Normal Map** — Neues Werkzeug: Aus jeder Textur eine Normal- oder Bump-Map machen, mit Live-Vorschau. Öffnet YTD, YDD, YDR, DDS, PSD, PNG und JPG
+- **Normal Map** — Vorhandene Karten umwandeln: Normal zu Bump und zurück. Karten für OpenGL werden erkannt und für GTA gedreht
+- **Normal Map** — Muster oder Logo auf eine vorhandene Normal Map legen, die Falten der Kleidung bleiben dabei erhalten
+- **DDS Creator** — Neues Werkzeug: Bilder in DDS umwandeln, einzeln oder ganze Ordner auf einmal. Format und Größe passen automatisch für GTA, und DDS oder YTD lassen sich zurück in PNG verwandeln
+- **Clips** — Ein hinzugefügter Song ist nach einem Neustart der App wieder weg. Die Lautstärke bleibt gespeichert
+
 # NOIR Clips 0.65.3
 
 31.12.2026 · German Roads, Skinny Arms und neue NVE-Oberfläche
