@@ -1,6 +1,6 @@
 {
-  "version": "0.65.8",
-  "notes": "Kleine Korrektur: Bei Low Render im NVE Editor steht jetzt richtig, was reinkommt.",
+  "version": "0.65.9",
+  "notes": "Kleine Korrektur: In der Taskleiste steht jetzt no!r Client.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "b2bac599c9141a257cd7aea3f7d1cad123ecddd5e496bc4b256e2c9df030d700",
-      "size": 104172544
+      "sha256": "8f20bda6869030b84d1f251726d99c4c175605a608637cdcc544557bdac5157a",
+      "size": 104173056
     }
   ],
   "components": [

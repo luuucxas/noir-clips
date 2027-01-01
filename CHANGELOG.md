@@ -1,3 +1,9 @@
+# NOIR Clips 0.65.9
+
+02.01.2027 · Neuer Name in der Taskleiste
+
+- **Programm** — In der Taskleiste steht jetzt „no!r Client“ statt „Kill-Clips aus Aufnahmen schneiden“
+
 # NOIR Clips 0.65.8
 
 02.01.2027 · Low Render richtig beschriftet
