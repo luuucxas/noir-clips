@@ -1,3 +1,9 @@
+# NOIR Clips 0.65.8
+
+02.01.2027 · Low Render richtig beschriftet
+
+- **NVE Editor** — Bei Low Render steht jetzt richtig, was reinkommt: nur lyra_lowrender und der Eintrag in der assembly.xml
+
 # NOIR Clips 0.65.7
 
 02.01.2027 · Kleiderschrank zum Drehen, saubere Waffenskins
