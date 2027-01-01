@@ -1,6 +1,6 @@
 {
-  "version": "0.65.5",
-  "notes": "NVE-Vorschau mit echter Landschaft vom Mount Chiliad, freier Uhrzeit, Sonne und Mond, echten Sternen und Himmel-Video. Wolken mischen übernimmt jetzt alles.",
+  "version": "0.65.6",
+  "notes": "Neu: Fraktionskleiderschrank. Alle Kleidungsstücke einer Fraktion im Browser, mit Kategorie, Ingame-Nummer und Laufsteg.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "8ae6cbf3a11f8be00b46b485d922ba96547a4087ebd6671894e7988fa6a4c922",
-      "size": 104122368
+      "sha256": "5da9f938bf6746230a83b229aa1f2a99b2fccf2ceeb74d92822d502b043bd381",
+      "size": 104157696
     }
   ],
   "components": [

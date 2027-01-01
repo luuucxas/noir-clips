@@ -1,3 +1,11 @@
+# NOIR Clips 0.65.6
+
+01.01.2027 · Fraktionskleiderschrank
+
+- **Fraktionskleiderschrank** — Neues Menü: Alle Kleidungsstücke einer Fraktion in einem offenen Kleiderschrank im Browser, mit Kategorie, Unterkategorie, Ingame-Nummer und Textur
+- **Fraktionskleiderschrank** — Die Outfits laufen auf dem Laufsteg. Ein Klick auf ein Kleidungsstück zeigt Kategorie und Nummer
+- **Fraktionskleiderschrank** — Filter nach Kategorie, Suche nach Name oder Nummer, und pro Fraktion eigene Leute, die bearbeiten dürfen
+
 # NOIR Clips 0.65.5
 
 01.01.2027 · NVE-Vorschau mit echter Landschaft, Uhrzeit und Himmel-Video
