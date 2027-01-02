@@ -1,6 +1,6 @@
 {
-  "version": "0.66.0",
-  "notes": "Fraktionskleiderschrank: Vorschau, Kleiderbügel, Stofffarben und Kleidungsnummern überarbeitet.",
+  "version": "0.66.1",
+  "notes": "Fraktionskleiderschrank: großer Kleiderschrank zum Durchschieben, Zoom und Nummer beim Anklicken, Kleidung hängt richtig am Haken.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "c2837f7f862b8a402747c8ebfe47c303c1565995c468e887776b692065e884ac",
-      "size": 103015936
+      "sha256": "de37a8b8a84121d9418fdeb7edd472b977ef4e2299af6c8f3b2634de9bd45491",
+      "size": 104173056
     }
   ],
   "components": [

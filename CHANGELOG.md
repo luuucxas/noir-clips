@@ -1,3 +1,13 @@
+# NOIR Clips 0.66.1
+
+02.01.2027 · Großer Kleiderschrank zum Durchschieben
+
+- **Fraktionskleiderschrank** — Neuer großer Kleiderschrank mit mehreren Ebenen: links zwei Stangen, rechts drei Böden, unten Schubladen. Das Outfit am Rand ist weg, auf den Laufsteg geht es oben
+- **Fraktionskleiderschrank** — Mausrad über der Kleidung schiebt sie auf der Stange durch, auf dem Handy mit dem Finger
+- **Fraktionskleiderschrank** — Ein Klick auf ein Kleidungsstück zeigt die Nummer direkt daneben, dann zoomt das Mausrad hinein. Das Fenster mit den Details ist weg
+- **Fraktionskleiderschrank** — Kleidung hängt richtig am Haken, genau wie bei den Vorschaubildern, und die Bilder sind schärfer. Dafür einmal „Link aktualisieren“ drücken
+- **Fraktionskleiderschrank** — Wer bearbeiten darf, trägt Nummer und Kategorie über den Stift am Schildchen ein
+
 # NOIR Clips 0.66.0
 
 03.01.2027 · Fraktionskleiderschrank im neuen Design
