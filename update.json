@@ -1,6 +1,6 @@
 {
-  "version": "0.66.5",
-  "notes": "Fraktionskleiderschrank: Filter für Männlich und Weiblich, aufgeräumte Liste.",
+  "version": "0.66.6",
+  "notes": "Fraktionskleiderschrank: gerade Ärmel, gut lesbare Namen, schärferer Zoom und neues Profil.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "0633ca0cbc77f564c0c43f0d872c1555699458a6f4c2a7c844d28a30e9995a18",
-      "size": 104195072
+      "sha256": "ef2b617f09088de97e63540746367f2115deb3de92273ee1e1c5473ea20f358b",
+      "size": 103038464
     }
   ],
   "components": [

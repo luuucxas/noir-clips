@@ -1,3 +1,13 @@
+# NOIR Clips 0.66.6
+
+02.01.2027 · Kleidung am Bügel und bessere Vorschauen
+
+- **Fraktionskleiderschrank** — Oberteile hängen mit geraden, symmetrischen Ärmeln am Bügel. Für bestehende Schränke den Schrank erneut veröffentlichen.
+- **Fraktionskleiderschrank** — Die Namen sind größer und besser lesbar. Eine Linie verbindet jedes Schild mit dem Stoff.
+- **Fraktionskleiderschrank** — Der vordere Ring verdeckt keine Ärmel mehr. Beim Drehen bleibt die Kleidung vollständig sichtbar.
+- **Fraktionskleiderschrank** — Beim Zoomen lädt die Seite früher die HD-Vorschau und nutzt vorhandene 3D-Modelle.
+- **Fraktionskleiderschrank** — Unter „Profil“ stehen Benutzername, Schrank und Berechtigung. Zum Bearbeiten direkt auf die Nummer klicken.
+
 # NOIR Clips 0.66.5
 
 02.01.2027 · Filter für Männlich und Weiblich
