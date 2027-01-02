@@ -1,6 +1,6 @@
 {
-  "version": "0.66.2",
-  "notes": "Fraktionskleiderschrank: komplett neues Design mit Lichtringen und viel schärferem Zoom.",
+  "version": "0.66.3",
+  "notes": "Fraktionskleiderschrank: Kleidung in 3D drehen, echte Farben bei dunklen Teilen, engere Abstände.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "67fc6d5198ad9be47fc01fd88637ca169fbcbbc41df429ff5a6bca1e5cf8aa81",
-      "size": 104174592
+      "sha256": "736646d6277051fcc210db307335bd2ea83f93c4ab7bc439a0cd81365a06a265",
+      "size": 104180224
     }
   ],
   "components": [

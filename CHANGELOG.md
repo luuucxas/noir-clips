@@ -1,3 +1,13 @@
+# NOIR Clips 0.66.3
+
+02.01.2027 · Kleidung im Schrank drehen
+
+- **Fraktionskleiderschrank** — Teil anklicken und mit gedrückter rechter Maustaste drehen, rundherum mit Rückseite. Auf dem Handy mit Wischen
+- **Fraktionskleiderschrank** — Dunkle Kleidung zeigt wieder ihre echten Farben und Muster, kein grauer Schleier mehr
+- **Fraktionskleiderschrank** — Die Kleidung hängt enger zusammen
+- **Fraktionskleiderschrank** — Beim Anklicken werden die anderen Teile nicht mehr dunkler
+- **Fraktionskleiderschrank** — Für die neuen Bilder und das Drehen einmal „Link aktualisieren“ drücken
+
 # NOIR Clips 0.66.2
 
 02.01.2027 · Kleiderschrank mit Lichtringen
