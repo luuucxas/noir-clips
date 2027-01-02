@@ -1,3 +1,9 @@
+# NOIR Clips 0.66.10
+
+02.01.2027 · Eigene Ablage für accs
+
+- **Fraktionskleiderschrank** — Bei accs kannst du unter „Hängt bei“ zwischen Oberteilen und Hosen wählen. Die Modellzuordnung bleibt erhalten.
+
 # NOIR Clips 0.66.9
 
 02.01.2027 · Kleidungsstücke automatisch einklappen

@@ -1,6 +1,6 @@
 {
-  "version": "0.66.9",
-  "notes": "Fraktionskleiderschrank: Karten klappen beim Verlassen automatisch zu. Die Vorschau bleibt sichtbar.",
+  "version": "0.66.10",
+  "notes": "Fraktionskleiderschrank: Bei accs kannst du zwischen Oberteilen und Hosen wählen.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "2e45bcd6ea27006265e3db773807d7b0a0f821adbbd49bcedc03878467ea92ad",
-      "size": 103041536
+      "sha256": "918e9d335e1ddd7f6bd53c0d4325675dcffe12a82536d07cdd1ba9699bd35ffe",
+      "size": 103042048
     }
   ],
   "components": [
