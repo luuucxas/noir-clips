@@ -1,6 +1,6 @@
 {
-  "version": "0.66.6",
-  "notes": "Fraktionskleiderschrank: gerade Ärmel, gut lesbare Namen, schärferer Zoom und neues Profil.",
+  "version": "0.66.7",
+  "notes": "Fraktionskleiderschrank: Kleidung bleibt in ihrer ursprünglichen Modellform. Bestehende Schränke erneut veröffentlichen.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,7 +35,7 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "ef2b617f09088de97e63540746367f2115deb3de92273ee1e1c5473ea20f358b",
+      "sha256": "8e17773c1d17c9e90a94237011fe1f3ec8093977ff9c8e2580e177aaa2ed0b14",
       "size": 103038464
     }
   ],

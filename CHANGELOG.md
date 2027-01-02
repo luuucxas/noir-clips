@@ -1,3 +1,9 @@
+# NOIR Clips 0.66.7
+
+02.01.2027 · Kleidung in der Standardform
+
+- **Fraktionskleiderschrank** — Einzelteile behalten ihre ursprüngliche Modellform in der Vorschau, auf der Seite und beim Drehen. Bestehende Schränke dafür erneut veröffentlichen.
+
 # NOIR Clips 0.66.6
 
 02.01.2027 · Kleidung am Bügel und bessere Vorschauen
