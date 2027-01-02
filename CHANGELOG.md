@@ -1,3 +1,15 @@
+# NOIR Clips 0.66.9
+
+02.01.2027 · Kleidungsstücke automatisch einklappen
+
+- **Fraktionskleiderschrank** — Nur das gewählte Kleidungsstück zeigt die Bearbeitungsfelder. Beim Verlassen der Karte klappt sie zu und die Vorschau bleibt sichtbar.
+
+# NOIR Clips 0.66.8
+
+02.01.2027 · Props richtig ausgerichtet
+
+- **Fraktionskleiderschrank** — Hüte, Brillen, Uhren und andere Props sind wie in der Anprobe ausgerichtet. Für bestehende Schränke den Schrank erneut veröffentlichen.
+
 # NOIR Clips 0.66.7
 
 02.01.2027 · Kleidung in der Standardform

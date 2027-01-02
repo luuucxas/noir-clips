@@ -1,6 +1,6 @@
 {
-  "version": "0.66.7",
-  "notes": "Fraktionskleiderschrank: Kleidung bleibt in ihrer ursprünglichen Modellform. Bestehende Schränke erneut veröffentlichen.",
+  "version": "0.66.9",
+  "notes": "Fraktionskleiderschrank: Karten klappen beim Verlassen automatisch zu. Die Vorschau bleibt sichtbar.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "8e17773c1d17c9e90a94237011fe1f3ec8093977ff9c8e2580e177aaa2ed0b14",
-      "size": 103038464
+      "sha256": "2e45bcd6ea27006265e3db773807d7b0a0f821adbbd49bcedc03878467ea92ad",
+      "size": 103041536
     }
   ],
   "components": [
