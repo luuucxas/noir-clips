@@ -1,42 +1,12 @@
 {
-  "version": "0.65.9",
-  "notes": "Kleine Korrektur: In der Taskleiste steht jetzt no!r Client.",
+  "version": "0.66.0",
+  "notes": "Fraktionskleiderschrank: Vorschau, Kleiderbügel, Stofffarben und Kleidungsnummern überarbeitet.",
   "files": [
-    {
-      "path": "nve/texture.part1",
-      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/texture.part1",
-      "sha256": "9ae0982f30f31d37b082cf55498bd4f63abb35e54c01f4c8a18d20141c1ef81c",
-      "size": 80000000
-    },
-    {
-      "path": "nve/texture.part2",
-      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/texture.part2",
-      "sha256": "65c43e2a6a30b20125137d169d5aa6f74102cf8ae3cb5d9fca87da07a5e957eb",
-      "size": 80000000
-    },
-    {
-      "path": "nve/texture.part3",
-      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/texture.part3",
-      "sha256": "406247f78e37f3d11bc25f75a4ac9addd441c2da68f313a9a81d5eb723aadacc",
-      "size": 79700992
-    },
-    {
-      "path": "nve/gunskins.rpf",
-      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/gunskins.rpf",
-      "sha256": "d3f6cf37f0f39d89a2071da3f6e1f2ae7615964af4ef0fc2ee7af84b487f5bef",
-      "size": 90099712
-    },
-    {
-      "path": "nve/arms.rpf",
-      "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/nve/arms.rpf",
-      "sha256": "c5bfc7a0243f3cfe9c8937a5af3c6493d8cbc16e1db228d14bdd38a69fa4f8ad",
-      "size": 4246016
-    },
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "8f20bda6869030b84d1f251726d99c4c175605a608637cdcc544557bdac5157a",
-      "size": 104173056
+      "sha256": "323a8e9dd321638e128f5c35de14c0e68ac288cfb4902d1a03c4d3fccb03cd2d",
+      "size": 432813056
     }
   ],
   "components": [

@@ -1,3 +1,11 @@
+# NOIR Clips 0.66.0
+
+03.01.2027 · Fraktionskleiderschrank im neuen Design
+
+- **Fraktionskleiderschrank** — Neuer Seitenhintergrund mit Orbitmotiv und überarbeitetem Kopfbereich
+- **Fraktionskleiderschrank** — Kleiderbügel aus der NOIR-CLIPS-Vorschau und Outfitvorschau ohne Lichtstreifen
+- **Fraktionskleiderschrank** — Kleidungsfarben in der Webansicht korrigiert
+- **Fraktionskleiderschrank** — Nummern erscheinen beim Anklicken am Kleidungsstück und öffnen die Details
 # NOIR Clips 0.65.9
 
 02.01.2027 · Neuer Name in der Taskleiste
