@@ -1,3 +1,14 @@
+# NOIR Clips 0.66.2
+
+02.01.2027 · Kleiderschrank mit Lichtringen
+
+- **Fraktionskleiderschrank** — Komplett neues Design: Die Kleidung hängt an schwebenden Lichtringen in einem dunklen Raum mit weißem Licht
+- **Fraktionskleiderschrank** — Das Mausrad dreht den Ring unter der Maus, auf dem Handy geht es mit dem Finger
+- **Fraktionskleiderschrank** — Beim Vergrößern sind die Bilder viel schärfer. Dafür einmal „Link aktualisieren“ drücken
+- **Fraktionskleiderschrank** — Die Leiste oben bleibt beim Vergrößern immer sichtbar, Plus und Minus sind weg
+- **Fraktionskleiderschrank** — Keine Namen mehr unter den Teilen, die Nummer kommt beim Anklicken
+- **Fraktionskleiderschrank** — Schwarzer Stoff ist durch neues Licht besser zu erkennen
+
 # NOIR Clips 0.66.1
 
 02.01.2027 · Großer Kleiderschrank zum Durchschieben

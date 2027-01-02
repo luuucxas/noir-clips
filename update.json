@@ -1,6 +1,6 @@
 {
-  "version": "0.66.1",
-  "notes": "Fraktionskleiderschrank: großer Kleiderschrank zum Durchschieben, Zoom und Nummer beim Anklicken, Kleidung hängt richtig am Haken.",
+  "version": "0.66.2",
+  "notes": "Fraktionskleiderschrank: komplett neues Design mit Lichtringen und viel schärferem Zoom.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "de37a8b8a84121d9418fdeb7edd472b977ef4e2299af6c8f3b2634de9bd45491",
-      "size": 104173056
+      "sha256": "67fc6d5198ad9be47fc01fd88637ca169fbcbbc41df429ff5a6bca1e5cf8aa81",
+      "size": 104174592
     }
   ],
   "components": [
