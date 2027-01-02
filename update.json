@@ -1,6 +1,6 @@
 {
-  "version": "0.66.3",
-  "notes": "Fraktionskleiderschrank: Kleidung in 3D drehen, echte Farben bei dunklen Teilen, engere Abstände.",
+  "version": "0.66.5",
+  "notes": "Fraktionskleiderschrank: Filter für Männlich und Weiblich, aufgeräumte Liste.",
   "files": [
     {
       "path": "nve/texture.part1",
@@ -35,8 +35,8 @@
     {
       "path": "noir Clips.exe",
       "url": "https://raw.githubusercontent.com/luuucxas/noir-clips/main/noir-Clips.exe",
-      "sha256": "736646d6277051fcc210db307335bd2ea83f93c4ab7bc439a0cd81365a06a265",
-      "size": 104180224
+      "sha256": "0633ca0cbc77f564c0c43f0d872c1555699458a6f4c2a7c844d28a30e9995a18",
+      "size": 104195072
     }
   ],
   "components": [

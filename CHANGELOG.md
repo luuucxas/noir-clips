@@ -1,3 +1,23 @@
+# NOIR Clips 0.66.5
+
+02.01.2027 · Filter für Männlich und Weiblich
+
+- **Fraktionskleiderschrank** — Neuer Filter für Männlich und Weiblich, im Programm und auf der Seite
+- **Fraktionskleiderschrank** — Bei jedem Teil lässt sich „Für“ einstellen: Männlich, Weiblich oder Beide. Meist wird es am Modell erkannt
+- **Fraktionskleiderschrank** — Die Liste der Kleidungsstücke ist aufgeräumt: jedes Teil ist eine Karte, das gewählte hat einen hellen Rand
+- **Fraktionskleiderschrank** — Auf der Seite verschiebt Linksklick das Bild nicht mehr, und unter den Teilen stehen klein die Namen
+
+# NOIR Clips 0.66.4
+
+02.01.2027 · Kleiderschrank ohne Charaktere
+
+- **Fraktionskleiderschrank** — Charaktere sind raus: Es gibt nur noch eine Liste mit Kleidungsstücken. Vorhandene Teile werden mit Nummer und Kategorie übernommen
+- **Fraktionskleiderschrank** — Ein Klick auf ein Teil zeigt es links am Bügel, drehen und zoomen wie auf der Seite
+- **Fraktionskleiderschrank** — Neue Teile kommen dazu und ersetzen nichts mehr, bis zu 200 pro Fraktion
+- **Fraktionskleiderschrank** — „Link aktualisieren“ lädt nur noch geänderte Teile hoch
+- **Fraktionskleiderschrank** — Neues Titelbild für Discord mit den Kleidungsstücken
+- **Fraktionskleiderschrank** — Auf der Seite: Alle Teile in echter Größe, kein Flackern beim schnellen Wechseln, Zoomen auch in einer Kategorie
+
 # NOIR Clips 0.66.3
 
 02.01.2027 · Kleidung im Schrank drehen
